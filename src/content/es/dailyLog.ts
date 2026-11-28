@@ -2,6 +2,24 @@ import type { DailyLogEntry } from "../en/dailyLog";
 
 export const dailyLogEntries: DailyLogEntry[] = [
   {
+    id: "best-vts-operator-contest-judge-2026-11",
+    date: "2026.11.26",
+    title: "Jurado del Concurso al Mejor Operador VTS 2026",
+    excerpt:
+      "Participé como jurado en el Concurso al Mejor Operador de Servicio de Tráfico Marítimo (VTS) 2026 de la Guardia Costera de Corea, celebrado en su Academia en Yeosu. La destreza sobresaliente de los operadores y su entrega total me conmovieron profundamente.",
+    location: "Academia de la Guardia Costera de Corea (Yeosu)",
+    body: [
+      "Asistí como jurado al Concurso al Mejor Operador VTS 2026, organizado por la Guardia Costera de Corea en la Academia de la Guardia Costera en Yeosu. Operadores VTS compitieron en un entorno de simulación de control de tráfico.",
+      "Su destreza fue verdaderamente sobresaliente, y la manera en que dieron lo mejor de sí en cada escenario me causó una profunda impresión. Fue reconfortante comprobar una vez más que la seguridad de nuestros mares está en manos tan capaces.",
+      "Me alegra y agradezco de corazón poder formar a personas como ellas y compartir un momento tan significativo. Mi sincero agradecimiento a la Guardia Costera de Corea y al personal de la Academia por preparar el concurso, y mi más cálido aliento a todos los operadores participantes.",
+    ],
+    images: [
+      "/images/evidence/best-vts-operator-contest-2026-judge.jpg",
+      "/images/evidence/best-vts-operator-contest-2026-hall.jpg",
+      "/images/evidence/best-vts-operator-contest-2026-group.jpg",
+    ],
+  },
+  {
     id: "komsa-maritime-content-contest-judge-2026-11",
     date: "2026.11.20",
     title: "Evaluación del Concurso de Contenidos de Seguridad Marítima 2026",

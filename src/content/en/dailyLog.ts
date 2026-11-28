@@ -28,6 +28,24 @@ export interface DailyLogEntry {
 // verified professional milestones; this is the human-interest counterpart.
 export const dailyLogEntries: DailyLogEntry[] = [
   {
+    id: "best-vts-operator-contest-judge-2026-11",
+    date: "2026.11.26",
+    title: "Judging the 2026 Best VTS Operator Competition",
+    excerpt:
+      "I served as a judge at the Korea Coast Guard's 2026 Best Vessel Traffic Service (VTS) Operator Competition at the Korea Coast Guard Academy in Yeosu. The operators' outstanding skill and wholehearted effort moved me deeply.",
+    location: "Korea Coast Guard Academy (Yeosu)",
+    body: [
+      "I took part as a judge in the 2026 Best VTS Operator Competition, hosted by the Korea Coast Guard at the Korea Coast Guard Academy in Yeosu. VTS operators competed in a traffic-control simulation environment.",
+      "Their skill was truly outstanding, and the way they gave their very best in every scenario left a deep impression on me. It was reassuring to see once again that the safety of our seas rests in such capable hands.",
+      "I am genuinely happy and grateful to teach alongside people like these and to share in an occasion like this. My heartfelt thanks to the Korea Coast Guard and the Coast Guard Academy staff who prepared the event, and my warm encouragement to every operator who took part.",
+    ],
+    images: [
+      "/images/evidence/best-vts-operator-contest-2026-judge.jpg",
+      "/images/evidence/best-vts-operator-contest-2026-hall.jpg",
+      "/images/evidence/best-vts-operator-contest-2026-group.jpg",
+    ],
+  },
+  {
     id: "komsa-maritime-content-contest-judge-2026-11",
     date: "2026.11.20",
     title: "2026 Maritime Safety Content Contest Judging",

@@ -2,6 +2,24 @@ import type { DailyLogEntry } from "../en/dailyLog";
 
 export const dailyLogEntries: DailyLogEntry[] = [
   {
+    id: "best-vts-operator-contest-judge-2026-11",
+    date: "2026.11.26",
+    title: "2026年 最優秀船舶交通管制官選抜競技大会 審査",
+    excerpt:
+      "麗水の海洋警察教育院で開かれた海洋警察庁「2026年 最優秀船舶交通管制官選抜競技大会」に審査委員として参加しました。管制官たちの優れた技量と全力を尽くす姿に深く感銘を受けました。",
+    location: "海洋警察教育院（麗水）",
+    body: [
+      "麗水にある海洋警察教育院で開かれた「2026年 最優秀船舶交通管制官選抜競技大会」（主催：海洋警察庁）に審査委員として参加しました。海上交通管制センター（VTS）の管制官たちが、管制シミュレーション環境でそれぞれの技量を競い合う場でした。",
+      "管制官たちの技量は本当に素晴らしく、一つひとつの場面で全力を尽くす姿にとても感銘を受けました。私たちの海の安全がこのような方々の手によって守られていることを、改めて心強く感じました。",
+      "このような方々と共に教育に携わり、このような意義深い場に立ち会えることを本当にうれしく、ありがたく思います。大会を準備してくださった海洋警察庁と海洋警察教育院の関係者の皆さま、そして参加したすべての管制官の皆さまに心から感謝と応援を送ります。",
+    ],
+    images: [
+      "/images/evidence/best-vts-operator-contest-2026-judge.jpg",
+      "/images/evidence/best-vts-operator-contest-2026-hall.jpg",
+      "/images/evidence/best-vts-operator-contest-2026-group.jpg",
+    ],
+  },
+  {
     id: "komsa-maritime-content-contest-judge-2026-11",
     date: "2026.11.20",
     title: "2026年 海洋安全コンテンツ公募展 審査",

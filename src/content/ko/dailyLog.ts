@@ -2,6 +2,24 @@ import type { DailyLogEntry } from "../en/dailyLog";
 
 export const dailyLogEntries: DailyLogEntry[] = [
   {
+    id: "best-vts-operator-contest-judge-2026-11",
+    date: "2026.11.26",
+    title: "2026년 최우수 선박교통관제사 선발 경진대회 심사",
+    excerpt:
+      "여수 해양경찰교육원에서 열린 해양경찰청 「'26년 최우수 선박교통관제사 선발 경진대회」에 심사위원으로 참여했습니다. 관제사들의 뛰어난 기량과 최선을 다하는 모습이 깊은 감동을 주었습니다.",
+    location: "해양경찰교육원(여수)",
+    body: [
+      "여수에 있는 해양경찰교육원에서 열린 「'26년 최우수 선박교통관제사 선발 경진대회」(주최: 해양경찰청)에 심사위원으로 참석했습니다. 해상교통관제센터(VTS)의 관제사들이 관제 시뮬레이션 환경에서 저마다의 기량을 겨루는 자리였습니다.",
+      "관제사들의 기량은 정말 뛰어났고, 한 장면 한 장면 최선을 다하는 모습이 무척 감명 깊었습니다. 우리 바다의 안전이 이런 분들의 손끝에서 지켜지고 있다는 사실이 새삼 든든하게 느껴졌습니다.",
+      "이런 분들과 함께 교육하고, 이런 뜻깊은 자리에 함께 있을 수 있다는 것이 참으로 기쁘고 감사합니다. 대회를 준비해 주신 해양경찰청과 해양경찰교육원 관계자 여러분, 그리고 참가한 모든 관제사 여러분께 깊은 감사와 응원을 보냅니다.",
+    ],
+    images: [
+      "/images/evidence/best-vts-operator-contest-2026-judge.jpg",
+      "/images/evidence/best-vts-operator-contest-2026-hall.jpg",
+      "/images/evidence/best-vts-operator-contest-2026-group.jpg",
+    ],
+  },
+  {
     id: "komsa-maritime-content-contest-judge-2026-11",
     date: "2026.11.20",
     title: "2026년 해양안전 콘텐츠 공모전 심사",
