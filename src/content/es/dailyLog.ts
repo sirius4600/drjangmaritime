@@ -9,7 +9,7 @@ export const dailyLogEntries: DailyLogEntry[] = [
       "Participé como jurado en el Concurso al Mejor Operador de Servicio de Tráfico Marítimo (VTS) 2026 de la Guardia Costera de Corea, celebrado en su Academia en Yeosu. La destreza sobresaliente de los operadores y su entrega total me conmovieron profundamente.",
     location: "Academia de la Guardia Costera de Corea (Yeosu)",
     body: [
-      "Asistí como jurado al Concurso al Mejor Operador VTS 2026, organizado por la Guardia Costera de Corea en la Academia de la Guardia Costera en Yeosu. Operadores VTS compitieron en un entorno de simulación de control de tráfico.",
+      "Al igual que el año pasado, asistí como jurado al Concurso al Mejor Operador VTS 2026, organizado por la Guardia Costera de Corea en la Academia de la Guardia Costera en Yeosu. Operadores VTS compitieron en un entorno de simulación de control de tráfico.",
       "Su destreza fue verdaderamente sobresaliente, y la manera en que dieron lo mejor de sí en cada escenario me causó una profunda impresión. Fue reconfortante comprobar una vez más que la seguridad de nuestros mares está en manos tan capaces.",
       "Este año, el título de Mejor Operador VTS fue para un operador del VTS Regional de Mokpo. Como el ganador asciende un grado, fue un escenario muy significativo para todos los participantes. Mi más sincera enhorabuena.",
       "Parece que fue ayer cuando, hace diez años, propuse por primera vez organizar un concurso como este, y hoy ya es una cita consolidada. El tiempo vuela.",

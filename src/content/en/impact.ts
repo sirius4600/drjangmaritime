@@ -67,6 +67,18 @@ export const impactTimeline: ImpactEntry[] = [
     images: ["/images/evidence/worktv-broadcast-2017.jpg"],
   },
   {
+    date: "2026.11",
+    category: "VTS",
+    title: "Judge, 2026 Best VTS Operator Competition",
+    detail:
+      "For the second year running, served as a judge evaluating operators' VTS skills at the Korea Coast Guard's 2026 Best Vessel Traffic Service Operator Competition, held at the Korea Coast Guard Academy in Yeosu. The winner is promoted by one rank; this year it went to an operator from Mokpo Regional VTS. I first proposed holding this competition about ten years ago.",
+    images: [
+      "/images/evidence/best-vts-operator-contest-2026-judge.jpg",
+      "/images/evidence/best-vts-operator-contest-2026-hall.jpg",
+      "/images/evidence/best-vts-operator-contest-2026-group.jpg",
+    ],
+  },
+  {
     date: "2025.11",
     category: "VTS",
     title: "Judge, 2025 Best VTS Operator Competition",

@@ -58,6 +58,18 @@ export const impactTimeline: ImpactEntry[] = [
     images: ["/images/evidence/worktv-broadcast-2017.jpg"],
   },
   {
+    date: "2026.11",
+    category: "VTS",
+    title: "2026年度 最優秀船舶交通管制官選抜競技大会 審査委員",
+    detail:
+      "海洋警察庁が麗水の海洋警察教育院で開催した「2026年度 最優秀船舶交通管制官選抜競技大会」で、2年連続で審査委員として管制官の管制能力を評価しました。最優秀管制官は一階級昇進し、今年は木浦広域VTSの管制官が選ばれました。この大会は約10年前に私が初めて開催を提案した大会です。",
+    images: [
+      "/images/evidence/best-vts-operator-contest-2026-judge.jpg",
+      "/images/evidence/best-vts-operator-contest-2026-hall.jpg",
+      "/images/evidence/best-vts-operator-contest-2026-group.jpg",
+    ],
+  },
+  {
     date: "2025.11",
     category: "VTS",
     title: "2025年度 最優秀船舶交通管制官選抜競技大会 審査委員",
