@@ -376,5 +376,23 @@ export const newsItems: NewsItem[] = [
     source: "Safety4Sea",
     sourceUrl: "https://safety4sea.com/imo-seeks-to-expand-onboard-training-opportunities-for-cadets/",
   },
+  {
+    id: "imo-mepc85-net-zero-framework-vote-december-2026",
+    category: "imo",
+    title: "IMO MEPC 85 to decide Net-Zero Framework adoption in early December",
+    summary: "The International Maritime Organization's Marine Environment Protection Committee 85th session runs from 30 November to 3 December 2026 in London, with a resumed extraordinary session scheduled for 4 December to vote on adopting the Net-Zero Framework. The framework would establish a global marine fuel standard combined with greenhouse-gas pricing for ships over 5,000 GT, representing about 85% of international shipping emissions. Nine industry bodies have called for governments to agree an achievable, enforceable regulatory framework after negotiations stalled in October 2025.",
+    date: "2026.11.29",
+    source: "Seatrade Maritime",
+    sourceUrl: "https://www.seatrade-maritime.com/regulations/industry-calls-for-regulatory-stability-ahead-of-mepc",
+  },
+  {
+    id: "south-korea-level4-autonomous-ships-2032-target",
+    category: "mass",
+    title: "South Korea targets fully unmanned Level 4 autonomous ships by 2032",
+    summary: "South Korea's Ministry of Oceans and Fisheries announced on 28 October 2026 plans to develop core technologies for fully unmanned Level 4 autonomous ships by 2032, with a goal to lead global autonomous-ship market orders by 2035. The strategy includes verifying reliability in domestic and international waters before commercialization. The government also aims to reduce casualties from marine accidents by 30% by 2030 through AI-enhanced maritime safety measures and increase port productivity by 30% through automated port infrastructure at Gwangyang Port by 2029.",
+    date: "2026.11.29",
+    source: "Safety4Sea",
+    sourceUrl: "https://safety4sea.com/south-korea-targets-fully-unmanned-autonomous-ship-technology-by-2032/",
+  },
 // --- daily-append-marker: the daily research job inserts new items just above this line. Do not remove or edit it. ---
 ];

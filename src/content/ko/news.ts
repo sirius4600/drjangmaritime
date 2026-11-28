@@ -342,5 +342,23 @@ export const newsItems: NewsItem[] = [
     source: "Safety4Sea",
     sourceUrl: "https://safety4sea.com/imo-seeks-to-expand-onboard-training-opportunities-for-cadets/",
   },
+  {
+    id: "imo-mepc85-net-zero-framework-vote-december-2026",
+    category: "imo",
+    title: "IMO MEPC 85, 12월 초 Net-Zero Framework 채택 결정",
+    summary: "국제해사기구(IMO) 해양환경보호위원회 제85차 회의가 2026년 11월 30일부터 12월 3일까지 런던에서 개최되며, 12월 4일에 Net-Zero Framework 채택 표결을 위한 특별회의가 예정되어 있다. 이 프레임워크는 국제 해운 배출량의 약 85%를 차지하는 5,000 총톤 이상 선박을 대상으로 글로벌 선박 연료 기준과 온실가스 가격 책정 메커니즘을 결합한다. 9개 업계 단체는 2025년 10월 협상이 중단된 이후 각국 정부가 실현 가능하고 집행 가능한 규제 프레임워크에 합의할 것을 촉구했다.",
+    date: "2026.11.29",
+    source: "Seatrade Maritime",
+    sourceUrl: "https://www.seatrade-maritime.com/regulations/industry-calls-for-regulatory-stability-ahead-of-mepc",
+  },
+  {
+    id: "south-korea-level4-autonomous-ships-2032-target",
+    category: "mass",
+    title: "한국, 2032년까지 완전 무인 레벨4 자율운항선박 기술 확보 목표",
+    summary: "해양수산부는 2026년 10월 28일 2032년까지 완전 무인 레벨4 자율운항선박 핵심기술을 확보하고 2035년까지 글로벌 자율운항선박 발주 시장 1위를 달성하겠다는 계획을 발표했다. 이 전략은 상용화 전 국내외 해역에서 안전성과 신뢰성 검증을 포함한다. 정부는 또한 AI 기반 해상안전 조치를 통해 2030년까지 해상사고 인명피해를 30% 감소시키고, 2029년까지 광양항에 자동화 항만 인프라를 구축해 2035년까지 항만 생산성을 30% 향상시키는 것을 목표로 한다.",
+    date: "2026.11.29",
+    source: "Safety4Sea",
+    sourceUrl: "https://safety4sea.com/south-korea-targets-fully-unmanned-autonomous-ship-technology-by-2032/",
+  },
 // --- daily-append-marker: the daily research job inserts new items just above this line. Do not remove or edit it. ---
 ];
