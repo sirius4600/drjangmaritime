@@ -37,6 +37,7 @@ export const dailyLogEntries: DailyLogEntry[] = [
     body: [
       "I took part as a judge in the 2026 Best VTS Operator Competition, hosted by the Korea Coast Guard at the Korea Coast Guard Academy in Yeosu. VTS operators competed in a traffic-control simulation environment.",
       "Their skill was truly outstanding, and the way they gave their very best in every scenario left a deep impression on me. It was reassuring to see once again that the safety of our seas rests in such capable hands.",
+      "It feels like only yesterday that I first proposed holding a competition like this, ten years ago, and now it has become an established event. Time truly flies.",
       "I am genuinely happy and grateful to teach alongside people like these and to share in an occasion like this. My heartfelt thanks to the Korea Coast Guard and the Coast Guard Academy staff who prepared the event, and my warm encouragement to every operator who took part.",
     ],
     images: [
