@@ -32,14 +32,15 @@ export const dailyLogEntries: DailyLogEntry[] = [
     date: "2026.11.26",
     title: "Judging the 2026 Best VTS Operator Competition",
     excerpt:
-      "I served as a judge at the Korea Coast Guard's 2026 Best Vessel Traffic Service (VTS) Operator Competition at the Korea Coast Guard Academy in Yeosu. The operators' outstanding skill and wholehearted effort moved me deeply.",
+      "As last year, I served as a judge at the Korea Coast Guard's 2026 Best VTS Operator Competition. I was struck by the outstanding skill of the nine operators who reached the final through two preliminary rounds, and I congratulate every finalist, above all the winner from Mokpo VTS.",
     location: "Korea Coast Guard Academy (Yeosu)",
     body: [
-      "As I did last year, I took part as a judge in the 2026 Best VTS Operator Competition, hosted by the Korea Coast Guard at the Korea Coast Guard Academy in Yeosu. VTS operators competed in a traffic-control simulation environment.",
-      "Their skill was truly outstanding, and the way they gave their very best in every scenario left a deep impression on me. It was reassuring to see once again that the safety of our seas rests in such capable hands.",
-      "This year's title of Best VTS Operator went to an operator from Mokpo Regional VTS. Because the winner is promoted by one rank, it was a deeply meaningful stage for every participant. My warmest congratulations.",
+      "As I did last year, I took part as a judge in the 2026 Best VTS Operator Competition, hosted by the Korea Coast Guard at the Korea Coast Guard Academy in Yeosu. Nine operators reached the final after two preliminary rounds. Simply standing on that final stage is already a remarkable achievement.",
+      "The final presented one complex, demanding traffic situation after another, and the operators worked through each of them calmly and precisely. Even from the judges' seat, I could not help thinking, \"This is truly impressive.\" It was deeply reassuring to see that the safety of our seas rests in hands like theirs.",
+      "The title of Best VTS Operator went to an operator from Mokpo Regional VTS. Because the winner is promoted by one rank, it is an award of real weight. My heartfelt congratulations. And the same applause goes to all nine finalists. Every one of you is a pride of our VTS operators.",
+      "Many VTS center directors from across the regions and numerous other guests came to watch to the very end and to offer their congratulations. The 27 new VTS operators who had just finished five weeks of training at our institute last week also stayed for the whole event. I am sure that watching their seniors compete was a valuable lesson and a meaningful experience they will long remember. It was a real joy to see those trainees again after our five weeks together.",
       "It feels like only yesterday that I first proposed holding a competition like this, ten years ago, and now it has become an established event. Time truly flies.",
-      "I am genuinely happy and grateful to teach alongside people like these and to share in an occasion like this. My heartfelt thanks to the Korea Coast Guard and the Coast Guard Academy staff who prepared the event, and my warm encouragement to every operator who took part.",
+      "I am genuinely happy and grateful to teach alongside people like these and to share in an occasion like this. My sincere thanks to the Korea Coast Guard and the Coast Guard Academy staff who prepared the event, and once again, my warmest congratulations to the nine finalists and the award winners.",
     ],
     images: [
       "/images/evidence/best-vts-operator-contest-2026-judge.jpg",

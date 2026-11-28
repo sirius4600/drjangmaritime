@@ -6,14 +6,15 @@ export const dailyLogEntries: DailyLogEntry[] = [
     date: "2026.11.26",
     title: "Jurado del Concurso al Mejor Operador VTS 2026",
     excerpt:
-      "Participé como jurado en el Concurso al Mejor Operador de Servicio de Tráfico Marítimo (VTS) 2026 de la Guardia Costera de Corea, celebrado en su Academia en Yeosu. La destreza sobresaliente de los operadores y su entrega total me conmovieron profundamente.",
+      "Al igual que el año pasado, participé como jurado en el Concurso al Mejor Operador VTS 2026 de la Guardia Costera de Corea. Me admiró la destreza de los nueve operadores que llegaron a la final tras dos rondas preliminares, y felicito a todos los finalistas, en especial al ganador del VTS de Mokpo.",
     location: "Academia de la Guardia Costera de Corea (Yeosu)",
     body: [
-      "Al igual que el año pasado, asistí como jurado al Concurso al Mejor Operador VTS 2026, organizado por la Guardia Costera de Corea en la Academia de la Guardia Costera en Yeosu. Operadores VTS compitieron en un entorno de simulación de control de tráfico.",
-      "Su destreza fue verdaderamente sobresaliente, y la manera en que dieron lo mejor de sí en cada escenario me causó una profunda impresión. Fue reconfortante comprobar una vez más que la seguridad de nuestros mares está en manos tan capaces.",
-      "Este año, el título de Mejor Operador VTS fue para un operador del VTS Regional de Mokpo. Como el ganador asciende un grado, fue un escenario muy significativo para todos los participantes. Mi más sincera enhorabuena.",
+      "Al igual que el año pasado, asistí como jurado al Concurso al Mejor Operador VTS 2026, organizado por la Guardia Costera de Corea en su Academia en Yeosu. Nueve operadores llegaron a la final tras superar dos rondas preliminares. Solo estar en esa final ya es un logro notable.",
+      "La final planteó una situación de tráfico compleja y exigente tras otra, y los operadores las resolvieron una a una con calma y precisión. Incluso desde la mesa del jurado no pude evitar pensar: «Esto es realmente admirable». Fue muy reconfortante ver que la seguridad de nuestros mares está en manos como las suyas.",
+      "El título de Mejor Operador VTS fue para un operador del VTS Regional de Mokpo. Como el ganador asciende un grado, es un premio de gran peso. Mi más sincera enhorabuena. Y el mismo aplauso para los nueve finalistas: cada uno de ustedes es un orgullo para nuestros operadores VTS.",
+      "Muchos directores de centros VTS de las distintas regiones y numerosos invitados asistieron hasta el final para presenciar el concurso y felicitar a los participantes. Los 27 nuevos operadores VTS que la semana pasada terminaron cinco semanas de formación en nuestro instituto también estuvieron presentes de principio a fin. Estoy seguro de que ver competir a sus compañeros veteranos fue para ellos una gran lección y una experiencia significativa que recordarán por mucho tiempo. Fue una gran alegría reencontrarme con esos alumnos tras nuestras cinco semanas juntos.",
       "Parece que fue ayer cuando, hace diez años, propuse por primera vez organizar un concurso como este, y hoy ya es una cita consolidada. El tiempo vuela.",
-      "Me alegra y agradezco de corazón poder formar a personas como ellas y compartir un momento tan significativo. Mi sincero agradecimiento a la Guardia Costera de Corea y al personal de la Academia por preparar el concurso, y mi más cálido aliento a todos los operadores participantes.",
+      "Me alegra y agradezco de corazón poder formar a personas como ellas y compartir un momento tan significativo. Mi sincero agradecimiento a la Guardia Costera de Corea y al personal de la Academia por preparar el concurso, y una vez más, mi más cálida enhorabuena a los nueve finalistas y a los galardonados.",
     ],
     images: [
       "/images/evidence/best-vts-operator-contest-2026-judge.jpg",

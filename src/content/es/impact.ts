@@ -62,7 +62,7 @@ export const impactTimeline: ImpactEntry[] = [
     category: "VTS",
     title: "Jurado, Concurso al Mejor Operador VTS 2026",
     detail:
-      "Por segundo año consecutivo, participé como jurado evaluando las competencias de los operadores en el Concurso al Mejor Operador VTS 2026 de la Guardia Costera de Corea, celebrado en su Academia en Yeosu. El ganador asciende un grado; este año fue un operador del VTS Regional de Mokpo. Propuse por primera vez organizar este concurso hace unos diez años.",
+      "Por segundo año consecutivo, participé como jurado evaluando las competencias de los nueve finalistas, seleccionados en dos rondas preliminares, en el Concurso al Mejor Operador VTS 2026 de la Guardia Costera de Corea, celebrado en su Academia en Yeosu. El ganador asciende un grado; este año fue un operador del VTS Regional de Mokpo. Propuse por primera vez organizar este concurso hace unos diez años.",
     images: [
       "/images/evidence/best-vts-operator-contest-2026-judge.jpg",
       "/images/evidence/best-vts-operator-contest-2026-hall.jpg",

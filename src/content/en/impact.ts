@@ -71,7 +71,7 @@ export const impactTimeline: ImpactEntry[] = [
     category: "VTS",
     title: "Judge, 2026 Best VTS Operator Competition",
     detail:
-      "For the second year running, served as a judge evaluating operators' VTS skills at the Korea Coast Guard's 2026 Best Vessel Traffic Service Operator Competition, held at the Korea Coast Guard Academy in Yeosu. The winner is promoted by one rank; this year it went to an operator from Mokpo Regional VTS. I first proposed holding this competition about ten years ago.",
+      "For the second year running, served as a judge evaluating the VTS skills of nine finalists, selected through two preliminary rounds, at the Korea Coast Guard's 2026 Best Vessel Traffic Service Operator Competition, held at the Korea Coast Guard Academy in Yeosu. The winner is promoted by one rank; this year it went to an operator from Mokpo Regional VTS. I first proposed holding this competition about ten years ago.",
     images: [
       "/images/evidence/best-vts-operator-contest-2026-judge.jpg",
       "/images/evidence/best-vts-operator-contest-2026-hall.jpg",
