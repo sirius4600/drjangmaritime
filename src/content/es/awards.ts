@@ -32,6 +32,11 @@ export const awards = [
     reason: "Contribución al desarrollo de la Guardia Costera de Corea · 73.º aniversario del Día de la Guardia Costera de Corea (10 sep. 2026)",
   },
   {
+    year: "2026",
+    title: "Reconocimiento del Comisionado General de la Guardia Costera de Corea",
+    reason: "Entregado en la Guardia Costera Regional del Mar del Sur · reunión extraordinaria del Comité Asesor de Políticas (30 nov. 2026)",
+  },
+  {
     year: "2021",
     title: "Premio al Artículo Destacado, Asociación Coreana de Ciencia Policial Marítima",
     reason: "«Estudio sobre el Desarrollo de un Modelo de Competencias Clave para Operadores VTS»",

@@ -35,6 +35,11 @@ export const awards = [
     reason: "Contribution to the development of the Korea Coast Guard · 73rd Korea Coast Guard Day (Sep 10, 2026)",
   },
   {
+    year: "2026",
+    title: "Citation, Commissioner General of the Korea Coast Guard",
+    reason: "Presented at the South Sea Regional Coast Guard · Policy Advisory Committee extraordinary meeting (Nov 30, 2026)",
+  },
+  {
     year: "2021",
     title: "Excellent Paper Award, Korean Association of Maritime Police Science",
     reason: "“A Study on the Development of a Core Competency Model for VTS Operators”",
