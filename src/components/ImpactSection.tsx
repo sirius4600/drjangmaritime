@@ -21,11 +21,11 @@ export function ImpactSection({ locale }: { locale: Locale }) {
       <Container>
         <div className="grid gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
           <div>
-            <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-ink">
+            <h2 data-reveal className="text-2xl md:text-3xl font-semibold tracking-tight text-ink">
               {ui.impact.heading}
             </h2>
             {ui.impact.subtext && (
-              <p className="mt-4 max-w-[40ch] text-[14px] leading-relaxed text-ink-soft">
+              <p data-reveal style={{ ["--i" as string]: 1 }} className="mt-4 max-w-[40ch] text-[14px] leading-relaxed text-ink-soft">
                 {ui.impact.subtext}
               </p>
             )}
@@ -59,7 +59,9 @@ export function ImpactSection({ locale }: { locale: Locale }) {
             {impactPillars.map((pillar, i) => (
               <div
                 key={pillar.title}
-                className={`rounded-2xl p-6 ${
+                data-reveal
+                style={{ ["--i" as string]: i }}
+                className={`lift-card rounded-2xl p-6 ${
                   i % 2 === 0
                     ? "bg-navy text-paper-on-navy"
                     : "bg-paper-raised border border-line/70 text-ink"

@@ -10,7 +10,7 @@ export function Expertise({ locale }: { locale: Locale }) {
   return (
     <section className="py-20 md:py-28">
       <Container>
-        <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-ink">
+        <h2 data-reveal className="text-2xl md:text-3xl font-semibold tracking-tight text-ink">
           {ui.expertise.heading}
         </h2>
 

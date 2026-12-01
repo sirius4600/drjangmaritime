@@ -79,7 +79,7 @@ export function Hero3D({ greeting, tapHint }: { greeting: string; tapHint: strin
           }}
           className="absolute bottom-4 right-4 rounded-full border border-[#3df2c4]/60 bg-[#061322]/85 px-3.5 py-1.5 text-[12px] font-semibold text-[#ffffff] backdrop-blur transition-colors hover:bg-[#0f9aa4]"
         >
-          👋 {tapHint}
+          <span className="hand-wave" aria-hidden="true">👋</span> {tapHint}
         </button>
       )}
     </div>

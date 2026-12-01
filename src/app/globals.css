@@ -93,7 +93,306 @@ body {
   }
 }
 
+/* ───────── 움직임 공통 (2026-12 디자인 고도화) ─────────
+   - 모든 움직임은 같은 곡선(감속형)을 쓴다: 빠르게 시작해 부드럽게 멈춘다.
+   - html.motion 이 붙어 있을 때만(=스크립트가 켜졌고, 사용자가 '동작 줄이기'를 켜지 않았을 때) 숨겼다가 보여 준다.
+     스크립트가 없으면 모든 내용이 처음부터 그대로 보인다. */
+:root {
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* 화면에 들어올 때 아래에서 살짝 올라오기 (--i 로 차례 지연) */
+html.motion [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  filter: blur(4px);
+  transition:
+    opacity 0.8s var(--ease-out),
+    transform 0.9s var(--ease-out),
+    filter 0.8s var(--ease-out);
+  transition-delay: calc(var(--i, 0) * 80ms);
+  will-change: opacity, transform;
+}
+html.motion [data-reveal].is-in {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+
+/* 첫 화면 글: 한 줄씩 차례로 */
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 22px, 0);
+    filter: blur(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+html.motion .hero-rise {
+  animation: rise-in 1s var(--ease-out) both;
+  animation-delay: calc(0.15s + var(--i, 0) * 0.12s);
+}
+
+/* 내리면 숨고 올리면 돌아오는 헤더 */
+.site-header {
+  transition:
+    transform 0.45s var(--ease-out),
+    box-shadow 0.3s ease,
+    background-color 0.3s ease;
+}
+.site-header[data-hidden="true"] {
+  transform: translate3d(0, -100%, 0);
+}
+.site-header[data-scrolled="true"] {
+  box-shadow: 0 10px 30px -18px rgb(11 20 32 / 0.35);
+}
+
+/* 메뉴 밑줄: 가운데에서 양옆으로 그어지기 */
+.nav-link {
+  position: relative;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 1.5px;
+  border-radius: 2px;
+  background: var(--accent-strong);
+  transform: scaleX(0);
+  transition: transform 0.35s var(--ease-out);
+}
+.nav-link:hover::after {
+  transform: scaleX(1);
+}
+
+/* 테두리를 따라 빛이 도는 버튼 */
+@property --spin {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+@keyframes border-spin {
+  to {
+    --spin: 360deg;
+  }
+}
+.glow-ring {
+  position: relative;
+  isolation: isolate;
+}
+.glow-ring::before {
+  content: "";
+  position: absolute;
+  inset: -1.5px;
+  z-index: -1;
+  border-radius: inherit;
+  background: conic-gradient(
+    from var(--spin),
+    transparent 0deg,
+    #7ff5ee 60deg,
+    transparent 120deg,
+    transparent 360deg
+  );
+  animation: border-spin 4s linear infinite;
+}
+.glow-ring::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: inherit;
+}
+
+/* 아이콘 타일: 화면에 들어오면 톡 튀어나오고, 카드에 손을 올리면 살짝 떠오르며 기운다 */
+.icon-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  transition:
+    transform 0.5s var(--ease-spring),
+    background-color 0.3s ease,
+    color 0.3s ease,
+    box-shadow 0.4s var(--ease-out);
+}
+.icon-tile svg {
+  transition: transform 0.6s var(--ease-spring);
+}
+.group:hover .icon-tile {
+  transform: translate3d(0, -3px, 0);
+  background: var(--accent-strong);
+  color: var(--paper-raised);
+  box-shadow: 0 12px 24px -12px var(--accent-strong);
+}
+.group:hover .icon-tile svg {
+  transform: rotate(-8deg) scale(1.08);
+}
+@keyframes icon-pop {
+  0% {
+    transform: scale(0.6) rotate(-12deg);
+    opacity: 0;
+  }
+  60% {
+    transform: scale(1.08) rotate(3deg);
+    opacity: 1;
+  }
+  100% {
+    transform: none;
+    opacity: 1;
+  }
+}
+html.motion [data-reveal] .icon-tile {
+  opacity: 0;
+}
+html.motion [data-reveal].is-in .icon-tile {
+  animation: icon-pop 0.7s var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * 80ms + 0.15s);
+}
+
+/* 화살표: 손을 올리면 앞으로 살짝 */
+.arrow-nudge {
+  transition: transform 0.35s var(--ease-out);
+}
+.group:hover .arrow-nudge,
+a:hover > .arrow-nudge {
+  transform: translate3d(3px, 0, 0);
+}
+.group:hover .arrow-nudge-up,
+a:hover > .arrow-nudge-up {
+  transform: translate3d(2px, -2px, 0);
+}
+
+/* 카드: 떠오르는 그림자 */
+.lift-card {
+  transition:
+    transform 0.5s var(--ease-out),
+    box-shadow 0.5s var(--ease-out),
+    border-color 0.3s ease;
+}
+.lift-card:hover {
+  transform: translate3d(0, -4px, 0);
+  box-shadow: 0 22px 40px -28px rgb(11 20 32 / 0.45);
+}
+
+/* 분석 흐름(Dr.UK 모델): 단계마다 차례로 불이 켜진다 */
+@keyframes stage-glow {
+  0%,
+  100% {
+    border-color: var(--navy-line);
+    box-shadow: none;
+  }
+  8%,
+  18% {
+    border-color: var(--accent);
+    box-shadow:
+      0 0 0 1px var(--accent),
+      0 14px 34px -16px var(--accent);
+  }
+  30% {
+    border-color: var(--navy-line);
+    box-shadow: none;
+  }
+}
+@keyframes stage-icon {
+  0%,
+  100% {
+    transform: none;
+  }
+  10% {
+    transform: translate3d(0, -3px, 0) scale(1.12);
+  }
+  22% {
+    transform: none;
+  }
+}
+@keyframes flow-dash {
+  to {
+    background-position: 24px 0;
+  }
+}
+html.motion .flow-stage {
+  animation: stage-glow 6s var(--ease-out) infinite;
+  animation-delay: calc(var(--i, 0) * 1.2s);
+}
+html.motion .flow-stage svg {
+  animation: stage-icon 6s var(--ease-out) infinite;
+  animation-delay: calc(var(--i, 0) * 1.2s);
+}
+.flow-link {
+  background: repeating-linear-gradient(
+    90deg,
+    var(--accent) 0 6px,
+    transparent 6px 12px
+  );
+  background-size: 24px 2px;
+  background-repeat: repeat-x;
+  background-position: 0 0;
+  opacity: 0.55;
+}
+html.motion .flow-link {
+  animation: flow-dash 1.2s linear infinite;
+}
+
+/* 손 흔들기 이모지 */
+@keyframes hand-wave {
+  0%,
+  60%,
+  100% {
+    transform: rotate(0deg);
+  }
+  10%,
+  30% {
+    transform: rotate(16deg);
+  }
+  20%,
+  40% {
+    transform: rotate(-8deg);
+  }
+}
+.hand-wave {
+  display: inline-block;
+  transform-origin: 70% 80%;
+}
+html.motion .hand-wave {
+  animation: hand-wave 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header,
+  .lift-card,
+  .icon-tile,
+  .icon-tile svg,
+  .arrow-nudge {
+    transition: none !important;
+  }
+  .glow-ring::before {
+    animation: none;
+  }
+}
+
 ::selection {
   background: var(--accent-soft);
   color: var(--accent-strong);
+}
+
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -6px, 0) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }

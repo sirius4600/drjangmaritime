@@ -16,26 +16,26 @@ export function Hero({ locale }: { locale: Locale }) {
       <div className="relative lg:min-h-[640px] lg:h-[calc(100svh-4rem)] lg:max-h-[860px]">
         <Container className="relative z-10 lg:absolute lg:inset-x-0 lg:top-0 lg:bottom-0 pointer-events-none pt-14 pb-6 lg:flex lg:h-full lg:items-center lg:py-0">
           <div className="max-w-xl pointer-events-auto">
-            <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-[#3dd6d0]">
+            <p className="hero-rise text-[12px] font-semibold uppercase tracking-[0.18em] text-[#3dd6d0]" style={{ ["--i" as string]: 0 }}>
               {ui.hero.eyebrow}
             </p>
-            <h1 className="mt-4 text-4xl md:text-5xl font-semibold tracking-tight leading-[1.1] text-[#f2f6f8]">
+            <h1 style={{ ["--i" as string]: 1 }} className="hero-rise mt-4 text-4xl md:text-5xl font-semibold tracking-tight leading-[1.1] text-[#f2f6f8]">
               {ui.hero.headline}
             </h1>
-            <p className="mt-6 max-w-[46ch] text-base md:text-lg leading-relaxed text-[#b7c6cf]">
+            <p style={{ ["--i" as string]: 2 }} className="hero-rise mt-6 max-w-[46ch] text-base md:text-lg leading-relaxed text-[#b7c6cf]">
               {ui.hero.subtext}
             </p>
-            <div className="mt-9 flex flex-wrap items-center gap-4">
+            <div style={{ ["--i" as string]: 3 }} className="hero-rise mt-9 flex flex-wrap items-center gap-4">
               <a
                 href="#intelligence"
-                className="inline-flex items-center gap-2 rounded-full bg-[#0f9aa4] px-6 py-3 text-sm font-semibold text-[#ffffff] transition-colors hover:bg-[#0c7c85]"
+                className="glow-ring inline-flex items-center gap-2 rounded-full bg-[#0f9aa4] px-6 py-3 text-sm font-semibold text-[#ffffff] shadow-[0_10px_30px_-10px_rgba(15,154,164,0.8)] transition-[background-color,transform] duration-300 hover:-translate-y-0.5 hover:bg-[#0c7c85]"
               >
                 {ui.hero.primaryCta}
-                <ArrowRight size={16} weight="bold" />
+                <ArrowRight size={16} weight="bold" className="arrow-nudge" />
               </a>
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 rounded-full border border-white/40 px-6 py-3 text-sm font-semibold text-[#f2f6f8] transition-colors hover:border-[#3dd6d0] hover:text-[#3dd6d0]"
+                className="inline-flex items-center gap-2 rounded-full border border-white/40 px-6 py-3 text-sm font-semibold text-[#f2f6f8] backdrop-blur-sm transition-[border-color,color,transform] duration-300 hover:-translate-y-0.5 hover:border-[#3dd6d0] hover:text-[#3dd6d0]"
               >
                 {ui.hero.secondaryCta}
               </a>

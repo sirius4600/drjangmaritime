@@ -21,10 +21,10 @@ export function ForOrganizations({ locale }: { locale: Locale }) {
     <section className="py-20 md:py-28">
       <Container>
         <div className="max-w-2xl">
-          <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-ink">
+          <h2 data-reveal className="text-2xl md:text-3xl font-semibold tracking-tight text-ink">
             {ui.organizations.heading}
           </h2>
-          <p className="mt-4 text-[15px] leading-relaxed text-ink-soft">
+          <p data-reveal style={{ ["--i" as string]: 1 }} className="mt-4 text-[15px] leading-relaxed text-ink-soft">
             {ui.organizations.subtext}
           </p>
         </div>
@@ -33,8 +33,10 @@ export function ForOrganizations({ locale }: { locale: Locale }) {
           {organizationServices.map((service, i) => {
             const Icon = icons[i];
             return (
-              <div key={service.title} className="flex gap-4">
-                <Icon size={22} weight="light" className="mt-1 shrink-0 text-accent-strong" />
+              <div key={service.title} data-reveal style={{ ["--i" as string]: i % 2 }} className="group flex gap-4">
+                <span className="icon-tile h-11 w-11">
+                  <Icon size={22} weight="duotone" />
+                </span>
                 <div>
                   <h3 className="text-[15px] font-semibold text-ink">
                     {service.title}
@@ -51,7 +53,7 @@ export function ForOrganizations({ locale }: { locale: Locale }) {
         <div className="mt-14">
           <a
             href="#contact"
-            className="inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 text-sm font-semibold text-paper transition-colors hover:bg-accent-strong"
+            className="inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3 text-sm font-semibold text-paper transition-[background-color,transform] duration-300 hover:-translate-y-0.5 hover:bg-accent-strong"
           >
             {ui.organizations.cta}
           </a>

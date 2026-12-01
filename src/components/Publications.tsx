@@ -42,10 +42,10 @@ export function Publications({ locale }: { locale: Locale }) {
     <section id="publications" className="py-20 md:py-28">
       <Container>
         <div className="max-w-2xl">
-          <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-ink">
+          <h2 data-reveal className="text-2xl md:text-3xl font-semibold tracking-tight text-ink">
             {ui.publications.heading}
           </h2>
-          <p className="mt-4 text-[15px] leading-relaxed text-ink-soft">
+          <p data-reveal style={{ ["--i" as string]: 1 }} className="mt-4 text-[15px] leading-relaxed text-ink-soft">
             {ui.publications.body}
           </p>
         </div>
@@ -77,7 +77,7 @@ export function Publications({ locale }: { locale: Locale }) {
                         />
                       )}
                     </div>
-                    <p className="font-mono text-[12px] whitespace-nowrap text-ink-soft md:text-right">
+                    <p className="font-mono text-[12px] text-ink-soft md:whitespace-nowrap md:text-right">
                       {item.meta}
                     </p>
                   </div>

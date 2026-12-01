@@ -12,10 +12,10 @@ export function Experience({ locale }: { locale: Locale }) {
   return (
     <section id="experience" className="py-20 md:py-28">
       <Container>
-        <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-ink">
+        <h2 data-reveal className="text-2xl md:text-3xl font-semibold tracking-tight text-ink">
           {ui.experience.heading}
         </h2>
-        <p className="mt-4 max-w-[52ch] text-[15px] leading-relaxed text-ink-soft">
+        <p data-reveal style={{ ["--i" as string]: 1 }} className="mt-4 max-w-[52ch] text-[15px] leading-relaxed text-ink-soft">
           {ui.experience.body}
         </p>
 

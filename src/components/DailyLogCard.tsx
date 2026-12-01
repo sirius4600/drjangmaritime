@@ -5,16 +5,20 @@ import type { Locale } from "@/i18n/config";
 export function DailyLogCard({
   entry,
   locale,
+  index = 0,
 }: {
   entry: DailyLogEntry;
   locale: Locale;
+  index?: number;
 }) {
   const thumbnail = entry.images?.[0];
 
   return (
     <a
       href={`/${locale}/log#${entry.id}`}
-      className="group flex flex-col overflow-hidden rounded-2xl border border-line/70 bg-paper-raised transition-colors hover:border-accent-strong/60"
+      data-reveal
+      style={{ ["--i" as string]: index }}
+      className="group flex flex-col overflow-hidden rounded-2xl border border-line/70 bg-paper-raised lift-card hover:border-accent-strong/60"
     >
       {thumbnail && (
         <div className="aspect-[16/10] w-full overflow-hidden">
@@ -23,7 +27,7 @@ export function DailyLogCard({
             alt={entry.title}
             width={640}
             height={400}
-            className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+            className="h-full w-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]"
           />
         </div>
       )}

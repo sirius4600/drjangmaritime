@@ -362,7 +362,7 @@ export function mountHeroScene(host: HTMLElement, opts: Opts): HeroScene {
   let nextAutoWave = 14;
   const startWave = () => {
     waveT = 2.4;
-    jumpT = 0.7;
+    jumpT = 0.9;
     opts.onWave?.();
   };
 
@@ -409,8 +409,10 @@ export function mountHeroScene(host: HTMLElement, opts: Opts): HeroScene {
   const charTop = new THREE.Vector3();
 
   function update(dt: number, t: number) {
-    pointer.x += (pointer.tx - pointer.x) * Math.min(1, dt * 4);
-    pointer.y += (pointer.ty - pointer.y) * Math.min(1, dt * 4);
+    // 시선·카메라는 지수 감쇠로 천천히 따라간다(프레임 속도와 무관하게 같은 느낌)
+    const follow = 1 - Math.exp(-dt * 3);
+    pointer.x += (pointer.tx - pointer.x) * follow;
+    pointer.y += (pointer.ty - pointer.y) * follow;
 
     seaU.uTime.value = t;
     if (!reducedMotion && t > nextAutoWave) {
@@ -466,41 +468,58 @@ export function mountHeroScene(host: HTMLElement, opts: Opts): HeroScene {
     });
 
     // 등장: 아래에서 튀어 오르며 커짐
-    introT = Math.min(1, introT + dt * 1.2);
-    const k = 1 - Math.pow(1 - introT, 3);
-    const overshoot = 1 + Math.sin(introT * Math.PI) * 0.12;
-    prof.root.scale.setScalar(Math.max(0.001, k * overshoot) * CHAR_SCALE);
+    // 등장: 감쇠 스프링처럼 커졌다가 한두 번 출렁이며 자리 잡는다
+    introT = Math.min(1, introT + dt * 0.9);
+    const spring = introT >= 1 ? 1 : 1 - Math.exp(-6 * introT) * Math.cos(introT * 11);
+    prof.root.scale.setScalar(Math.max(0.001, spring) * CHAR_SCALE);
 
     // 숨쉬기·점프
+    // 점프: 살짝 웅크렸다가(예비 동작) → 포물선으로 뛰고 → 착지할 때 눌렸다 펴진다
     let jy = 0;
+    let squash = 0;
     if (jumpT > 0) {
       jumpT = Math.max(0, jumpT - dt);
-      const p = 1 - jumpT / 0.7;
-      jy = Math.sin(p * Math.PI) * 0.45;
+      const p = 1 - jumpT / 0.9;
+      if (p < 0.18) {
+        squash = Math.sin((p / 0.18) * Math.PI) * 0.09;
+      } else if (p < 0.78) {
+        const q = (p - 0.18) / 0.6;
+        jy = 4 * q * (1 - q) * 0.4;
+        squash = -Math.sin(q * Math.PI) * 0.05;
+      } else {
+        const q = (p - 0.78) / 0.22;
+        squash = Math.sin(q * Math.PI) * 0.07 * (1 - q * 0.5);
+      }
     }
-    prof.body.position.y = jy + Math.sin(t * 2.2) * 0.02;
-    prof.body.scale.set(1 + Math.sin(t * 2.2) * 0.008, 1 - Math.sin(t * 2.2) * 0.008, 1);
+    const breathe = Math.sin(t * 1.6);
+    prof.body.position.y = jy + breathe * 0.015;
+    prof.body.scale.set(1 + breathe * 0.006 + squash * 0.6, 1 - breathe * 0.006 - squash, 1 + squash * 0.6);
 
     // 고개: 마우스 쪽으로
     prof.head.rotation.y = THREE.MathUtils.clamp(pointer.x * 0.6 - prof.root.rotation.y * 0.6, -0.7, 0.7);
     prof.head.rotation.x = THREE.MathUtils.clamp(-pointer.y * 0.25, -0.25, 0.3);
-    prof.head.rotation.z = Math.sin(t * 1.3) * 0.04;
+    prof.head.rotation.z = Math.sin(t * 0.9) * 0.035 + (pointer.x - pointer.tx) * 0.15;
 
     // 팔: 손 흔들기
     const [left, right] = prof.arms;
     if (waveT > 0) {
       waveT = Math.max(0, waveT - dt);
-      const ramp = Math.min(1, (2.4 - waveT) * 5, waveT * 5);
-      right.rotation.z = 0.12 + ramp * (2.5 + Math.sin(t * 14) * 0.35);
-      right.rotation.x = -ramp * 0.2;
+      // 팔 들기/내리기는 부드러운 곡선(smoothstep), 흔들기는 사람 손처럼 초당 약 2.5번
+      const el = 2.4 - waveT;
+      const up = Math.min(1, el / 0.35, waveT / 0.45);
+      const ramp = up * up * (3 - 2 * up);
+      const swing = Math.sin(el * Math.PI * 2 * 2.5) * 0.32;
+      right.rotation.z = 0.12 + ramp * (2.45 + swing);
+      right.rotation.x = -ramp * 0.18;
     } else {
-      right.rotation.z = 0.12 + Math.sin(t * 2.2) * 0.03;
+      right.rotation.z = 0.12 + breathe * 0.025;
       right.rotation.x = 0;
     }
-    left.rotation.z = -0.12 - Math.sin(t * 2.2) * 0.03;
+    left.rotation.z = -0.12 - breathe * 0.025;
 
     // 깜빡임 대신 웃는 눈을 살짝 눌렀다 펴기
-    const eyeBlink = (t % 4.2) < 0.12 ? 0.35 : 1;
+    const bt = t % 4.2;
+    const eyeBlink = bt < 0.16 ? 1 - Math.sin((bt / 0.16) * Math.PI) * 0.65 : 1;
     prof.eyes.forEach((e) => e.scale.set(1, eyeBlink, 1));
 
     // 카메라 시차

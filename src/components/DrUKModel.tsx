@@ -1,6 +1,5 @@
 import { Fragment } from "react";
 import {
-  ArrowRight,
   Brain,
   ChartLineUp,
   Database,
@@ -21,13 +20,13 @@ export function DrUKModel({ locale }: { locale: Locale }) {
     <section className="bg-navy py-20 md:py-28">
       <Container>
         <div className="max-w-2xl">
-          <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-paper-on-navy">
+          <h2 data-reveal className="text-2xl md:text-3xl font-semibold tracking-tight text-paper-on-navy">
             {ui.drUkModel.heading}
           </h2>
-          <p className="mt-2 text-[15px] font-medium text-accent-strong">
+          <p data-reveal style={{ ["--i" as string]: 1 }} className="mt-2 text-[15px] font-medium text-accent-strong">
             {ui.drUkModel.subheading}
           </p>
-          <p className="mt-5 text-[15px] leading-relaxed text-ink-soft-on-navy">
+          <p data-reveal style={{ ["--i" as string]: 1 }} className="mt-5 text-[15px] leading-relaxed text-ink-soft-on-navy">
             {ui.drUkModel.body}
           </p>
         </div>
@@ -37,18 +36,16 @@ export function DrUKModel({ locale }: { locale: Locale }) {
             const Icon = stageIcons[i];
             return (
               <Fragment key={label}>
-                <div className="flex flex-1 items-center gap-4 rounded-xl border border-navy-line bg-navy-raised px-5 py-4 md:flex-col md:items-center md:py-6 md:text-center">
-                  <Icon size={22} weight="light" className="shrink-0 text-accent-strong" />
+                <div data-reveal
+                  style={{ ["--i" as string]: i }}
+                  className="flow-stage flex flex-1 items-center gap-4 rounded-xl border border-navy-line bg-navy-raised px-5 py-4 md:flex-col md:items-center md:py-6 md:text-center">
+                  <Icon size={26} weight="duotone" className="shrink-0 text-accent-strong" />
                   <span className="text-[13px] font-semibold text-paper-on-navy md:mt-1">
                     {label}
                   </span>
                 </div>
                 {i < stages.length - 1 && (
-                  <ArrowRight
-                    size={16}
-                    weight="bold"
-                    className="hidden shrink-0 text-navy-line md:block"
-                  />
+                  <span aria-hidden="true" className="flow-link hidden h-[2px] w-6 shrink-0 md:block" />
                 )}
               </Fragment>
             );

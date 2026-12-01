@@ -24,7 +24,7 @@ const categoryIcons: Record<NewsCategory, typeof Globe> = {
   seafarer: UsersThree,
 };
 
-export function NewsCard({ item, locale }: { item: NewsItem; locale: Locale }) {
+export function NewsCard({ item, locale, index = 0 }: { item: NewsItem; locale: Locale; index?: number }) {
   const ui = getUiDictionary(locale);
   const Icon = categoryIcons[item.category];
 
@@ -33,7 +33,9 @@ export function NewsCard({ item, locale }: { item: NewsItem; locale: Locale }) {
       href={item.sourceUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="group flex flex-col rounded-2xl border border-line/70 bg-paper-raised p-7 transition-colors hover:border-accent-strong/60"
+      data-reveal
+      style={{ ["--i" as string]: index }}
+      className="group flex flex-col rounded-2xl border border-line/70 bg-paper-raised p-7 lift-card hover:border-accent-strong/60"
     >
       <div className="flex items-center justify-between gap-3">
         <span className="inline-flex items-center gap-1.5 rounded-full border border-line px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wide text-ink-soft">
@@ -52,9 +54,9 @@ export function NewsCard({ item, locale }: { item: NewsItem; locale: Locale }) {
 
       <div className="mt-6 flex items-center justify-between border-t border-line/70 pt-4 text-[12px] text-ink-soft">
         <span>{item.source}</span>
-        <span className="inline-flex items-center gap-1 font-medium text-accent-strong transition-transform group-hover:translate-x-0.5">
+        <span className="inline-flex items-center gap-1 font-medium text-accent-strong">
           {ui.news.readMore}
-          <ArrowUpRight size={13} weight="bold" />
+          <ArrowUpRight size={13} weight="bold" className="arrow-nudge arrow-nudge-up" />
         </span>
       </div>
     </a>

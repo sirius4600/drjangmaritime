@@ -63,10 +63,10 @@ export function Research({ locale }: { locale: Locale }) {
     <section id="research" className="py-20 md:py-28">
       <Container>
         <div className="max-w-2xl">
-          <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-ink">
+          <h2 data-reveal className="text-2xl md:text-3xl font-semibold tracking-tight text-ink">
             {ui.research.heading}
           </h2>
-          <p className="mt-4 text-[15px] leading-relaxed text-ink-soft">
+          <p data-reveal style={{ ["--i" as string]: 1 }} className="mt-4 text-[15px] leading-relaxed text-ink-soft">
             {ui.research.body}
           </p>
         </div>

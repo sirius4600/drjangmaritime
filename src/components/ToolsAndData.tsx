@@ -19,10 +19,10 @@ export function ToolsAndData({ locale }: { locale: Locale }) {
     <section id="tools" className="py-20 md:py-28">
       <Container>
         <div className="max-w-2xl">
-          <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-ink">
+          <h2 data-reveal className="text-2xl md:text-3xl font-semibold tracking-tight text-ink">
             {ui.tools.heading}
           </h2>
-          <p className="mt-4 text-[15px] leading-relaxed text-ink-soft">
+          <p data-reveal style={{ ["--i" as string]: 1 }} className="mt-4 text-[15px] leading-relaxed text-ink-soft">
             {ui.tools.body}
           </p>
         </div>
@@ -35,13 +35,16 @@ export function ToolsAndData({ locale }: { locale: Locale }) {
               return (
                 <div
                   key={tool.name}
-                  className="rounded-2xl border border-line/70 bg-paper-raised p-8 sm:flex sm:items-start sm:justify-between sm:gap-8"
+                  data-reveal
+                  className="group lift-card rounded-2xl border border-line/70 bg-paper-raised p-8 hover:border-accent-strong/60 sm:flex sm:items-start sm:justify-between sm:gap-8"
                 >
                   <div className="flex items-start gap-4">
-                    <Icon size={26} weight="light" className="mt-1 shrink-0 text-accent-strong" />
+                    <span className="icon-tile h-12 w-12">
+                      <Icon size={26} weight="duotone" />
+                    </span>
                     <div>
                       <h3 className="text-lg font-semibold text-ink">{tool.name}</h3>
-                      <p className="mt-2 max-w-[52ch] text-[14px] leading-relaxed text-ink-soft">
+                      <p data-reveal style={{ ["--i" as string]: 1 }} className="mt-2 max-w-[52ch] text-[14px] leading-relaxed text-ink-soft">
                         {tool.description}
                       </p>
                     </div>
@@ -61,10 +64,14 @@ export function ToolsAndData({ locale }: { locale: Locale }) {
                 return (
                   <div
                     key={tool.name}
-                    className="rounded-2xl border border-line/70 bg-paper-raised p-7"
+                    data-reveal
+                    style={{ ["--i" as string]: i + 1 }}
+                    className="group lift-card rounded-2xl border border-line/70 bg-paper-raised p-7 hover:border-accent-strong/60"
                   >
                     <div className="flex items-start justify-between gap-4">
-                      <Icon size={22} weight="light" className="text-accent-strong" />
+                      <span className="icon-tile h-11 w-11">
+                        <Icon size={22} weight="duotone" />
+                      </span>
                       <span className="rounded-full border border-line px-2.5 py-1 text-[10px] font-semibold uppercase tracking-wide text-ink-soft">
                         {tool.status}
                       </span>

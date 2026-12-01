@@ -4,6 +4,10 @@ import "../globals.css";
 import { isLocale, locales, type Locale } from "@/i18n/config";
 import { getUiDictionary } from "@/i18n/ui";
 import { notFound } from "next/navigation";
+import { SiteMotion } from "@/components/SiteMotion";
+
+// 움직임 켜기: 첫 화면이 그려지기 전에 html.motion 을 붙인다. 4초 안에 SiteMotion 이 안 뜨면 다시 떼어 내용이 숨지 않게 한다.
+const motionBoot = `(function(){try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;var r=document.documentElement;r.classList.add("motion");setTimeout(function(){if(!window.__motionReady)r.classList.remove("motion")},4000)}catch(e){}})();`;
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -93,6 +97,7 @@ export default async function LocaleLayout({
   return (
     <html
       lang={rawLocale}
+      suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body
@@ -100,7 +105,9 @@ export default async function LocaleLayout({
           rawLocale === "ko" ? " break-keep" : ""
         }`}
       >
+        <script dangerouslySetInnerHTML={{ __html: motionBoot }} />
         {children}
+        <SiteMotion />
       </body>
     </html>
   );

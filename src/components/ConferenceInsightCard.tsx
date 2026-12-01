@@ -4,14 +4,18 @@ import type { Locale } from "@/i18n/config";
 export function ConferenceInsightCard({
   entry,
   locale,
+  index = 0,
 }: {
   entry: ConferenceInsightEntry;
   locale: Locale;
+  index?: number;
 }) {
   return (
     <a
       href={`/${locale}/insights#${entry.id}`}
-      className="group flex flex-col overflow-hidden rounded-2xl border border-line/70 bg-paper-raised p-7 transition-colors hover:border-accent-strong/60"
+      data-reveal
+      style={{ ["--i" as string]: index }}
+      className="group flex flex-col overflow-hidden rounded-2xl border border-line/70 bg-paper-raised p-7 lift-card hover:border-accent-strong/60"
     >
       <span className="font-mono text-[11px] text-ink-soft">
         {entry.eventLabel} · {entry.date} · {entry.sessionCode}

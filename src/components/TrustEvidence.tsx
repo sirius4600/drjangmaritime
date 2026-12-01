@@ -51,14 +51,14 @@ export function TrustEvidence({ locale }: { locale: Locale }) {
           <h2 className="mt-8 text-2xl md:text-3xl font-semibold tracking-tight text-ink">
             {ui.trustEvidence.heading}
           </h2>
-          <p className="mt-4 max-w-[52ch] text-[15px] leading-relaxed text-ink-soft">
+          <p data-reveal style={{ ["--i" as string]: 1 }} className="mt-4 max-w-[52ch] text-[15px] leading-relaxed text-ink-soft">
             {profile.credential}. {profile.license}. {ui.trustEvidence.advisorLine}
           </p>
 
           <div className="mt-10 divide-y divide-line/70 border-t border-line/70">
             {sortedAwards.map((award) => (
               <div
-                key={`${award.year}-${award.title}`}
+                key={`${award.year}-${award.title}-${award.reason ?? ""}`}
                 className="grid grid-cols-[3.5rem_1fr] gap-4 py-4"
               >
                 <span className="font-mono text-[13px] text-ink-soft">

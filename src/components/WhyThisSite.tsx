@@ -16,10 +16,10 @@ export function WhyThisSite({ locale }: { locale: Locale }) {
     <section id="intelligence" className="py-20 md:py-28">
       <Container className="grid gap-12 lg:grid-cols-2 lg:gap-20">
         <div>
-          <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-ink">
+          <h2 data-reveal className="text-2xl md:text-3xl font-semibold tracking-tight text-ink">
             {ui.whyThisSite.heading}
           </h2>
-          <p className="mt-5 max-w-[52ch] text-[15px] leading-relaxed text-ink-soft">
+          <p data-reveal style={{ ["--i" as string]: 1 }} className="mt-5 max-w-[52ch] text-[15px] leading-relaxed text-ink-soft">
             {ui.whyThisSite.body}
           </p>
         </div>
@@ -28,12 +28,10 @@ export function WhyThisSite({ locale }: { locale: Locale }) {
           {ui.whyThisSite.pillars.map((pillar, i) => {
             const Icon = icons[i];
             return (
-              <div key={pillar.title} className="flex gap-5 py-6 first:pt-0">
-                <Icon
-                  size={22}
-                  weight="light"
-                  className="mt-1 shrink-0 text-accent-strong"
-                />
+              <div key={pillar.title} data-reveal style={{ ["--i" as string]: i }} className="group flex gap-5 py-6 first:pt-0">
+                <span className="icon-tile h-11 w-11">
+                  <Icon size={22} weight="duotone" />
+                </span>
                 <div>
                   <h3 className="text-base font-semibold text-ink">
                     {pillar.title}

@@ -14,10 +14,10 @@ export function Contact({ locale }: { locale: Locale }) {
     <section id="contact" className="py-20 md:py-28">
       <Container className="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
         <div>
-          <h2 className="text-2xl md:text-3xl font-semibold tracking-tight text-ink">
+          <h2 data-reveal className="text-2xl md:text-3xl font-semibold tracking-tight text-ink">
             {ui.contact.heading}
           </h2>
-          <p className="mt-4 max-w-[46ch] text-[15px] leading-relaxed text-ink-soft">
+          <p data-reveal style={{ ["--i" as string]: 1 }} className="mt-4 max-w-[46ch] text-[15px] leading-relaxed text-ink-soft">
             {ui.contact.body}
           </p>
 
