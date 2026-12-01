@@ -4,14 +4,14 @@ export const dailyLogEntries: DailyLogEntry[] = [
   {
     id: "south-sea-kcg-appreciation-2026-11",
     date: "2026.11.30",
-    title: "Certificado de agradecimiento del Comisionado de la Guardia Costera Regional del Mar del Sur",
+    title: "Certificado de agradecimiento del Comisionado General de la Guardia Costera de Corea",
     excerpt:
-      "En una reunión extraordinaria del Comité Asesor de Políticas de la Guardia Costera Regional del Mar del Sur recibí un certificado de agradecimiento de su Comisionado. Fue aún más significativo por reconocer los años que he trabajado junto a la Guardia Costera como asesor de políticas.",
+      "En una reunión extraordinaria del Comité Asesor de Políticas de la Guardia Costera Regional del Mar del Sur recibí un certificado de agradecimiento del Comisionado General de la Guardia Costera de Corea. Fue aún más significativo recibirlo en el comité en el que participo desde 2018.",
     location: "Comité Asesor de Políticas de la Guardia Costera Regional del Mar del Sur",
     body: [
-      "El lunes 30 de noviembre recibí un certificado de agradecimiento del Comisionado de la Guardia Costera Regional del Mar del Sur en la reunión extraordinaria de 2026 de su Comité Asesor de Políticas, celebrada bajo el lema del desarrollo de las políticas futuras, la comunicación y la unidad de la Guardia Costera de Corea. Como asesor de políticas de la Guardia Costera Regional del Mar del Sur desde 2018, me emocionó especialmente que fuera en agradecimiento por ese apoyo a sus políticas y a su labor sobre el terreno.",
+      "El lunes 30 de noviembre recibí un certificado de agradecimiento del Comisionado General de la Guardia Costera de Corea en la reunión extraordinaria de 2026 del Comité Asesor de Políticas de la Guardia Costera Regional del Mar del Sur, celebrada bajo el lema del desarrollo de las políticas futuras, la comunicación y la unidad de la Guardia Costera de Corea. Como asesor de políticas de la Guardia Costera Regional del Mar del Sur desde 2018, me emocionó especialmente recibirlo en el mismo foro donde he apoyado sus políticas y su labor sobre el terreno.",
       "Asesores de muchos ámbitos se reunieron para intercambiar opiniones sobre las políticas futuras y la orientación de la Guardia Costera, y para compartir un tiempo de comunicación y convivencia.",
-      "Trabajar con la Guardia Costera, que protege la seguridad de nuestros mares, es para mí una gran satisfacción. Justo después del Concurso al Mejor Operador VTS de la semana pasada, fue una semana que me recordó una vez más lo profundo de mi vínculo con la Guardia Costera. Mi sincero agradecimiento al Comisionado y a todo el personal por este honor; lo corresponderé siguiendo ofreciendo un asesoramiento útil para quienes trabajan sobre el terreno.",
+      "Trabajar con la Guardia Costera, que protege la seguridad de nuestros mares, es para mí una gran satisfacción. Justo después del Concurso al Mejor Operador VTS de la semana pasada, fue una semana que me recordó una vez más lo profundo de mi vínculo con la Guardia Costera. Mi sincero agradecimiento al Comisionado General por este honor y al personal de la Guardia Costera Regional del Mar del Sur que organizó el encuentro; lo corresponderé siguiendo ofreciendo un asesoramiento útil para quienes trabajan sobre el terreno.",
     ],
     images: [
       "/images/evidence/south-sea-kcg-appreciation-2026-award.jpg",
@@ -35,6 +35,7 @@ export const dailyLogEntries: DailyLogEntry[] = [
     ],
     images: [
       "/images/evidence/best-vts-operator-contest-2026-judge.jpg",
+      "/images/evidence/best-vts-operator-contest-2026-all.jpg",
       "/images/evidence/best-vts-operator-contest-2026-hall.jpg",
       "/images/evidence/best-vts-operator-contest-2026-group.jpg",
     ],

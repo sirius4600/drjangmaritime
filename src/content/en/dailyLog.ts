@@ -30,14 +30,14 @@ export const dailyLogEntries: DailyLogEntry[] = [
   {
     id: "south-sea-kcg-appreciation-2026-11",
     date: "2026.11.30",
-    title: "Certificate of Appreciation from the Commissioner of the South Sea Regional Coast Guard",
+    title: "Certificate of Appreciation from the Commissioner General of the Korea Coast Guard",
     excerpt:
-      "At an extraordinary meeting of the South Sea Regional Coast Guard Policy Advisory Committee, I received a certificate of appreciation from the Regional Commissioner. It meant all the more as a thank-you for my years working alongside the Coast Guard as a policy advisor.",
+      "At an extraordinary meeting of the South Sea Regional Coast Guard Policy Advisory Committee, I received a certificate of appreciation from the Commissioner General of the Korea Coast Guard. Receiving it among the advisory committee I have served on since 2018 made it all the more meaningful.",
     location: "South Sea Regional Coast Guard Policy Advisory Committee",
     body: [
-      "On Monday, November 30, I received a certificate of appreciation from the Commissioner of the South Sea Regional Coast Guard at the 2026 extraordinary meeting of its Policy Advisory Committee, held under the theme of future policy development, communication and unity for the Korea Coast Guard. Having served as a policy advisor to the South Sea Regional Coast Guard since 2018, I was especially moved that it was given in thanks for that support to the Coast Guard's policy and field work.",
+      "On Monday, November 30, I received a certificate of appreciation from the Commissioner General of the Korea Coast Guard at the 2026 extraordinary meeting of the South Sea Regional Coast Guard Policy Advisory Committee, held under the theme of future policy development, communication and unity for the Korea Coast Guard. Having served as a policy advisor to the South Sea Regional Coast Guard since 2018, I was especially moved to receive it in the very forum where I have supported the Coast Guard's policy and field work.",
       "Advisors from many fields came together at the meeting to share views on the Coast Guard's future policies and direction, and to spend time in open communication and fellowship.",
-      "Working with the Coast Guard, who keep our seas safe, is a great source of fulfillment for me. Coming right after last week's Best VTS Operator Competition, it was a week that reminded me once again how deep my ties with the Coast Guard run. My sincere thanks to the Commissioner and everyone involved for this honor; I will repay it by continuing to offer advice that helps those in the field.",
+      "Working with the Coast Guard, who keep our seas safe, is a great source of fulfillment for me. Coming right after last week's Best VTS Operator Competition, it was a week that reminded me once again how deep my ties with the Coast Guard run. My sincere thanks to the Commissioner General for this honor and to the South Sea Regional Coast Guard staff who arranged the occasion; I will repay it by continuing to offer advice that helps those in the field.",
     ],
     images: [
       "/images/evidence/south-sea-kcg-appreciation-2026-award.jpg",
@@ -61,6 +61,7 @@ export const dailyLogEntries: DailyLogEntry[] = [
     ],
     images: [
       "/images/evidence/best-vts-operator-contest-2026-judge.jpg",
+      "/images/evidence/best-vts-operator-contest-2026-all.jpg",
       "/images/evidence/best-vts-operator-contest-2026-hall.jpg",
       "/images/evidence/best-vts-operator-contest-2026-group.jpg",
     ],

@@ -65,6 +65,7 @@ export const impactTimeline: ImpactEntry[] = [
       "해양경찰청이 여수 해양경찰교육원에서 개최한 '26년도 최우수 선박교통관제사 선발 경진대회'에서 2년 연속 심사위원으로 1·2차 예선을 거쳐 결선에 오른 관제사 9명의 관제 역량을 평가했습니다. 최우수 관제사는 한 단계 승급하며, 올해는 목포광역 VTS 관제사가 선발되었습니다. 이 대회는 약 10년 전 처음 개최를 제안했던 대회입니다.",
     images: [
       "/images/evidence/best-vts-operator-contest-2026-judge.jpg",
+      "/images/evidence/best-vts-operator-contest-2026-all.jpg",
       "/images/evidence/best-vts-operator-contest-2026-hall.jpg",
       "/images/evidence/best-vts-operator-contest-2026-group.jpg",
     ],
