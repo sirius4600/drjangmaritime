@@ -1,6 +1,7 @@
 import { ArrowRight } from "@phosphor-icons/react/dist/ssr";
 import { Container } from "./Container";
 import { Hero3D } from "./Hero3D";
+import { KineticHeadline } from "./KineticHeadline";
 import type { Locale } from "@/i18n/config";
 import { getUiDictionary } from "@/i18n/ui";
 
@@ -15,13 +16,11 @@ export function Hero({ locale }: { locale: Locale }) {
       {/* 휴대폰: 글 아래에 3D, 데스크톱: 화면 전체 3D 위에 글 */}
       <div className="relative lg:min-h-[640px] lg:h-[calc(100svh-4rem)] lg:max-h-[860px]">
         <Container className="relative z-10 lg:absolute lg:inset-x-0 lg:top-0 lg:bottom-0 pointer-events-none pt-14 pb-6 lg:flex lg:h-full lg:items-center lg:py-0">
-          <div className="max-w-xl pointer-events-auto">
+          <div className="max-w-2xl pointer-events-auto">
             <p className="hero-rise text-[12px] font-semibold uppercase tracking-[0.18em] text-[#3dd6d0]" style={{ ["--i" as string]: 0 }}>
               {ui.hero.eyebrow}
             </p>
-            <h1 style={{ ["--i" as string]: 1 }} className="hero-rise mt-4 text-4xl md:text-5xl font-semibold tracking-tight leading-[1.1] text-[#f2f6f8]">
-              {ui.hero.headline}
-            </h1>
+            <KineticHeadline text={ui.hero.headline} className="mt-4 text-[2.6rem] font-bold leading-[1.05] tracking-[-0.03em] text-[#f2f6f8] md:text-6xl xl:text-7xl" />
             <p style={{ ["--i" as string]: 2 }} className="hero-rise mt-6 max-w-[46ch] text-base md:text-lg leading-relaxed text-[#b7c6cf]">
               {ui.hero.subtext}
             </p>

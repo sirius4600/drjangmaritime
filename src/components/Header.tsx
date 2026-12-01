@@ -18,6 +18,11 @@ export function Header({ locale }: { locale: Locale }) {
     { label: ui.nav.about, href: `/${locale}#about` },
   ];
 
+  // 일본어·스페인어는 메뉴 글자가 길어 더 넓은 화면에서만 한 줄 메뉴를 펼친다
+  const wide = locale === "ja" || locale === "es";
+  const navShow = wide ? "hidden 2xl:flex" : "hidden xl:flex";
+  const menuHide = wide ? "2xl:hidden" : "xl:hidden";
+
   return (
     <header className="site-header sticky top-0 z-40 border-b border-line/70 bg-paper/80 backdrop-blur-xl backdrop-saturate-150">
       <Container className="flex h-16 items-center justify-between gap-6">
@@ -49,7 +54,7 @@ export function Header({ locale }: { locale: Locale }) {
             </span>
           </a>
 
-          <nav className="hidden xl:flex items-center gap-5 2xl:gap-7 text-[13px] font-medium text-ink-soft">
+          <nav className={`${navShow} items-center gap-5 2xl:gap-7 text-[13px] font-medium text-ink-soft`}>
             {navItems.map((item) => (
               <a
                 key={item.href}
@@ -65,7 +70,7 @@ export function Header({ locale }: { locale: Locale }) {
         <div className="flex items-center gap-3 shrink-0">
           <LanguageSwitcher locale={locale} />
           {/* 좁은 화면: 메뉴 펼치기 */}
-          <details className="group/menu relative xl:hidden">
+          <details className={`group/menu relative ${menuHide}`}>
             <summary
               aria-label="Menu"
               className="flex h-9 w-9 cursor-pointer list-none items-center justify-center rounded-full border border-line/80 text-ink transition-colors hover:border-accent-strong [&::-webkit-details-marker]:hidden"

@@ -2,6 +2,8 @@ import { Header } from "@/components/Header";
 import { VtsLibraryBanner } from "@/components/VtsLibraryBanner";
 import { Hero } from "@/components/Hero";
 import { ProofStrip } from "@/components/ProofStrip";
+import { Marquee } from "@/components/Marquee";
+import { PhotoWallSection } from "@/components/PhotoWallSection";
 import { WhyThisSite } from "@/components/WhyThisSite";
 import { ImpactSection } from "@/components/ImpactSection";
 import { DailyLogSection } from "@/components/DailyLogSection";
@@ -37,7 +39,9 @@ export default async function Home({
       <main className="flex-1">
         <Hero locale={locale} />
         <ProofStrip locale={locale} />
+        <Marquee />
         <WhyThisSite locale={locale} />
+        <PhotoWallSection locale={locale} />
         <ImpactSection locale={locale} />
         <DailyLogSection locale={locale} />
         <ToolsAndData locale={locale} />

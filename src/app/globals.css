@@ -426,3 +426,196 @@ html.motion .hand-wave {
     transform: none;
   }
 }
+
+/* ───────── 2단계 고도화: 눈에 띄는 타이포·사진 벽·벤토 ───────── */
+
+/* 첫 화면 제목: 글자마다 물결처럼 솟아오르기 */
+@keyframes char-rise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0.6em, 0) rotate(8deg);
+    filter: blur(8px);
+  }
+  60% {
+    opacity: 1;
+    filter: blur(0);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+.kinetic-char {
+  display: inline-block;
+}
+html.motion .kinetic-char {
+  animation: char-rise 0.9s var(--ease-out) both;
+  animation-delay: calc(0.2s + var(--c, 0) * 0.035s);
+}
+
+/* 첫 화면 제목 위로 빛이 한 번 지나가기 */
+@keyframes sheen {
+  from {
+    background-position: 120% 0;
+  }
+  to {
+    background-position: -20% 0;
+  }
+}
+.hero-sheen {
+  background-image: linear-gradient(
+    100deg,
+    #f2f6f8 0%,
+    #f2f6f8 40%,
+    #8ff4ee 50%,
+    #f2f6f8 60%,
+    #f2f6f8 100%
+  );
+  background-size: 250% 100%;
+  background-position: -20% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+html.motion .hero-sheen {
+  animation: sheen 2.6s ease-in-out 1.6s both;
+}
+
+/* 큰 글자 띠 */
+@keyframes marquee-left {
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+@keyframes marquee-right {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: none;
+  }
+}
+.marquee-solid,
+.marquee-outline {
+  font-size: clamp(2.2rem, 6vw, 5.5rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+.marquee-solid {
+  color: var(--ink);
+}
+.marquee-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--accent-strong);
+}
+html.motion .marquee-track[data-dir="left"] {
+  animation: marquee-left 40s linear infinite;
+}
+html.motion .marquee-track[data-dir="right"] {
+  animation: marquee-right 46s linear infinite;
+}
+
+/* 현장 사진 벽: 두 줄이 반대로 흐르고, 손을 올리면 멈춤 */
+html.motion .photo-row[data-dir="left"] {
+  animation: marquee-left 70s linear infinite;
+}
+html.motion .photo-row[data-dir="right"] {
+  animation: marquee-right 80s linear infinite;
+}
+.photo-wall:hover .photo-row,
+.photo-wall:focus-within .photo-row {
+  animation-play-state: paused;
+}
+
+/* 벤토: 문서 줄이 차례로 쌓임 */
+@keyframes line-grow {
+  0%,
+  8% {
+    opacity: 0;
+    transform: translate3d(-10px, 0, 0);
+  }
+  20%,
+  85% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+html.motion .bento-line {
+  animation: line-grow 5s var(--ease-out) infinite;
+  animation-delay: calc(var(--i, 0) * 0.35s);
+}
+/* 벤토: 레이더 */
+@keyframes sweep-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes blip {
+  0%,
+  100% {
+    opacity: 0.15;
+    r: 3;
+  }
+  8% {
+    opacity: 1;
+    r: 6;
+  }
+  40% {
+    opacity: 0.5;
+    r: 4.5;
+  }
+}
+html.motion .bento-sweep {
+  animation: sweep-rotate 4s linear infinite;
+}
+html.motion .bento-blip {
+  animation: blip 4s ease-out infinite;
+}
+/* 벤토: 관계망 */
+@keyframes link-draw {
+  0% {
+    stroke-dashoffset: 140;
+    opacity: 0.15;
+  }
+  40%,
+  80% {
+    stroke-dashoffset: 0;
+    opacity: 0.75;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.15;
+  }
+}
+@keyframes node-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.25);
+  }
+}
+.bento-link {
+  stroke-dasharray: 140;
+}
+html.motion .bento-link {
+  animation: link-draw 4.5s var(--ease-out) infinite;
+  animation-delay: calc(var(--i, 0) * 0.3s);
+}
+html.motion .bento-node {
+  animation: node-pulse 3s ease-in-out infinite;
+  animation-delay: calc(var(--i, 0) * 0.4s);
+}
+
+/* 큰 숫자 */
+.stat-big {
+  font-size: clamp(2.4rem, 5vw, 4.25rem);
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
