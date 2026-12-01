@@ -59,6 +59,17 @@ export const impactTimeline: ImpactEntry[] = [
   },
   {
     date: "2026.11",
+    category: "政策諮問",
+    title: "海洋警察庁長 感謝状 受賞",
+    detail:
+      "南海地方海洋警察庁 政策諮問委員会 臨時会議（2026.11.30）で、海洋警察庁長より感謝状をいただきました。2018年から南海地方海洋警察庁の政策諮問委員として、海洋警察の政策と現場を支援してきた活動への感謝の意です。",
+    images: [
+      "/images/evidence/south-sea-kcg-appreciation-2026-award.jpg",
+      "/images/evidence/south-sea-kcg-appreciation-2026-group.jpg",
+    ],
+  },
+  {
+    date: "2026.11",
     category: "VTS",
     title: "2026年度 最優秀船舶交通管制官選抜競技大会 審査委員",
     detail:
@@ -68,6 +79,16 @@ export const impactTimeline: ImpactEntry[] = [
       "/images/evidence/best-vts-operator-contest-2026-all.jpg",
       "/images/evidence/best-vts-operator-contest-2026-hall.jpg",
       "/images/evidence/best-vts-operator-contest-2026-group.jpg",
+    ],
+  },
+  {
+    date: "2026.11",
+    category: "海洋安全",
+    title: "2026年 海洋安全コンテンツ公募展 審査委員",
+    detail:
+      "海洋水産部・海洋警察庁・韓国海洋交通安全公団（KOMSA）が共同で開催した国民参加型の「2026年 海洋安全コンテンツ公募展」で審査委員を務め、絵・AIデザイン・AIショート動画・絵文字・海洋交通安全ラジオの5部門の応募作を評価しました。",
+    images: [
+      "/images/news/2026-maritime-safety-content-contest-poster.jpg",
     ],
   },
   {

@@ -1,13 +1,12 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { Lightbox, type LightboxItem } from "./Lightbox";
 import Image from "next/image";
 import { getUiDictionary } from "@/i18n/ui";
 import type { Locale } from "@/i18n/config";
 
-type GalleryItem =
-  | { kind: "image"; src: string }
-  | { kind: "video"; src: string; poster: string };
+type GalleryItem = LightboxItem;
 
 export function EvidenceGallery({
   images,
@@ -28,18 +27,9 @@ export function EvidenceGallery({
     ...(video ? [{ kind: "video", ...video } as GalleryItem] : []),
   ];
 
-  useEffect(() => {
-    if (openIndex === null) return;
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setOpenIndex(null);
-    };
-    window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [openIndex]);
 
   if (items.length === 0) return null;
 
-  const open = openIndex !== null ? items[openIndex] : null;
 
   return (
     <>
@@ -80,59 +70,16 @@ export function EvidenceGallery({
         ))}
       </div>
 
-      {open && (
-        <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-6"
-          onClick={() => setOpenIndex(null)}
-        >
-          <button
-            type="button"
-            onClick={() => setOpenIndex(null)}
-            aria-label={ui.evidencePhotos.closeLabel}
-            className="absolute right-6 top-6 text-[14px] font-medium text-white/80 transition hover:text-white"
-          >
-            {ui.evidencePhotos.closeLabel} ✕
-          </button>
-          {open.kind === "video" ? (
-            <video
-              key={open.src}
-              src={open.src}
-              poster={open.poster}
-              controls
-              autoPlay
-              playsInline
-              className="max-h-[85vh] w-auto max-w-[90vw] rounded-lg"
-              onClick={(e) => e.stopPropagation()}
-            />
-          ) : (
-            <Image
-              src={open.src}
-              alt={alt}
-              width={1600}
-              height={1200}
-              className="max-h-[85vh] w-auto max-w-[90vw] rounded-lg object-contain"
-              onClick={(e) => e.stopPropagation()}
-            />
-          )}
-          {items.length > 1 && (
-            <div className="absolute bottom-6 flex gap-2">
-              {items.map((_, i) => (
-                <button
-                  key={i}
-                  type="button"
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    setOpenIndex(i);
-                  }}
-                  aria-label={`${ui.evidencePhotos.viewLabel} ${i + 1}`}
-                  className={`h-2 w-2 rounded-full transition ${
-                    i === openIndex ? "bg-white" : "bg-white/40"
-                  }`}
-                />
-              ))}
-            </div>
-          )}
-        </div>
+      {openIndex !== null && (
+        <Lightbox
+          items={items}
+          index={openIndex}
+          alt={alt}
+          locale={locale}
+          closeLabel={ui.evidencePhotos.closeLabel}
+          onChange={setOpenIndex}
+          onClose={() => setOpenIndex(null)}
+        />
       )}
     </>
   );

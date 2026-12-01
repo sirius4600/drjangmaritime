@@ -59,6 +59,17 @@ export const impactTimeline: ImpactEntry[] = [
   },
   {
     date: "2026.11",
+    category: "정책자문",
+    title: "해양경찰청장 감사장 수상",
+    detail:
+      "남해지방해양경찰청 정책자문위원회 임시회의(2026.11.30)에서 해양경찰청장 감사장을 받았습니다. 2018년부터 남해지방해양경찰청 정책자문위원으로 해양경찰의 정책과 현장을 지원해 온 활동에 대한 감사의 뜻입니다.",
+    images: [
+      "/images/evidence/south-sea-kcg-appreciation-2026-award.jpg",
+      "/images/evidence/south-sea-kcg-appreciation-2026-group.jpg",
+    ],
+  },
+  {
+    date: "2026.11",
     category: "VTS",
     title: "2026년도 최우수 선박교통관제사 선발 경진대회 심사위원",
     detail:
@@ -68,6 +79,16 @@ export const impactTimeline: ImpactEntry[] = [
       "/images/evidence/best-vts-operator-contest-2026-all.jpg",
       "/images/evidence/best-vts-operator-contest-2026-hall.jpg",
       "/images/evidence/best-vts-operator-contest-2026-group.jpg",
+    ],
+  },
+  {
+    date: "2026.11",
+    category: "해양안전",
+    title: "2026년 해양안전 콘텐츠 공모전 심사위원",
+    detail:
+      "해양수산부·해양경찰청·한국해양교통안전공단(KOMSA)이 함께 연 대국민 「2026년 해양안전 콘텐츠 공모전」에서 심사위원으로 그림·AI 디자인물·AI 숏폼 영상·이모티콘·해양교통안전 라디오 5개 분야 응모작을 평가했습니다.",
+    images: [
+      "/images/news/2026-maritime-safety-content-contest-poster.jpg",
     ],
   },
   {

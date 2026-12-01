@@ -68,6 +68,17 @@ export const impactTimeline: ImpactEntry[] = [
   },
   {
     date: "2026.11",
+    category: "Policy Advisory",
+    title: "Certificate of Appreciation from the Commissioner General of the Korea Coast Guard",
+    detail:
+      "Received a certificate of appreciation from the Commissioner General of the Korea Coast Guard at the extraordinary meeting of the South Sea Regional Coast Guard Policy Advisory Committee (Nov 30, 2026), in recognition of my work as a policy advisor to the South Sea Regional Coast Guard since 2018.",
+    images: [
+      "/images/evidence/south-sea-kcg-appreciation-2026-award.jpg",
+      "/images/evidence/south-sea-kcg-appreciation-2026-group.jpg",
+    ],
+  },
+  {
+    date: "2026.11",
     category: "VTS",
     title: "Judge, 2026 Best VTS Operator Competition",
     detail:
@@ -77,6 +88,16 @@ export const impactTimeline: ImpactEntry[] = [
       "/images/evidence/best-vts-operator-contest-2026-all.jpg",
       "/images/evidence/best-vts-operator-contest-2026-hall.jpg",
       "/images/evidence/best-vts-operator-contest-2026-group.jpg",
+    ],
+  },
+  {
+    date: "2026.11",
+    category: "Maritime Safety",
+    title: "Judge, 2026 Maritime Safety Content Contest",
+    detail:
+      "Served as a judge for the nationwide 2026 Maritime Safety Content Contest, jointly organized by the Ministry of Oceans and Fisheries, the Korea Coast Guard and the Korea Maritime Transportation Safety Authority (KOMSA), evaluating entries in five categories: drawings, AI designs, AI short-form videos, emoticons and maritime traffic safety radio.",
+    images: [
+      "/images/news/2026-maritime-safety-content-contest-poster.jpg",
     ],
   },
   {

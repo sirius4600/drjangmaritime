@@ -59,6 +59,17 @@ export const impactTimeline: ImpactEntry[] = [
   },
   {
     date: "2026.11",
+    category: "Asesoría de políticas",
+    title: "Certificado de agradecimiento del Comisionado General de la Guardia Costera de Corea",
+    detail:
+      "Recibí un certificado de agradecimiento del Comisionado General de la Guardia Costera de Corea en la reunión extraordinaria del Comité Asesor de Políticas de la Guardia Costera Regional del Mar del Sur (30 de noviembre de 2026), en reconocimiento a mi labor como asesor de políticas desde 2018.",
+    images: [
+      "/images/evidence/south-sea-kcg-appreciation-2026-award.jpg",
+      "/images/evidence/south-sea-kcg-appreciation-2026-group.jpg",
+    ],
+  },
+  {
+    date: "2026.11",
     category: "VTS",
     title: "Jurado, Concurso al Mejor Operador VTS 2026",
     detail:
@@ -68,6 +79,16 @@ export const impactTimeline: ImpactEntry[] = [
       "/images/evidence/best-vts-operator-contest-2026-all.jpg",
       "/images/evidence/best-vts-operator-contest-2026-hall.jpg",
       "/images/evidence/best-vts-operator-contest-2026-group.jpg",
+    ],
+  },
+  {
+    date: "2026.11",
+    category: "Seguridad marítima",
+    title: "Jurado, Concurso de Contenidos de Seguridad Marítima 2026",
+    detail:
+      "Participé como jurado en el Concurso nacional de Contenidos de Seguridad Marítima 2026, organizado conjuntamente por el Ministerio de Océanos y Pesca, la Guardia Costera de Corea y la Autoridad de Seguridad del Transporte Marítimo de Corea (KOMSA), evaluando obras en cinco categorías: dibujos, diseños con IA, vídeos cortos con IA, emoticonos y radio de seguridad del tráfico marítimo.",
+    images: [
+      "/images/news/2026-maritime-safety-content-contest-poster.jpg",
     ],
   },
   {
