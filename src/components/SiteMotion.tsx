@@ -30,6 +30,16 @@ export function SiteMotion() {
       { rootMargin: "0px 0px -8% 0px", threshold: 0.08 },
     );
     document.querySelectorAll("[data-reveal]").forEach((el) => io.observe(el));
+    // 빠르게 내리거나 메뉴로 건너뛰어 지나친 내용도 빠짐없이 보이게 한다
+    const revealPassed = () => {
+      const limit = window.innerHeight;
+      document.querySelectorAll("[data-reveal]:not(.is-in)").forEach((el) => {
+        if (el.getBoundingClientRect().top < limit) {
+          el.classList.add("is-in");
+          io.unobserve(el);
+        }
+      });
+    };
 
     // 3) 숫자 올라가기
     const countIo = new IntersectionObserver(
@@ -77,10 +87,13 @@ export function SiteMotion() {
           header.dataset.scrolled = y > 8 ? "true" : "false";
         }
         if (Math.abs(y - lastY) > 4) lastY = y;
+        revealPassed();
         ticking = false;
       });
     };
     window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("hashchange", revealPassed);
+    revealPassed();
     // 메뉴로 이동(포커스)할 때는 헤더가 다시 보이게
     const onFocus = () => header && (header.dataset.hidden = "false");
     header?.addEventListener("focusin", onFocus);
@@ -89,6 +102,7 @@ export function SiteMotion() {
       io.disconnect();
       countIo.disconnect();
       window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("hashchange", revealPassed);
       header?.removeEventListener("focusin", onFocus);
     };
   }, []);
