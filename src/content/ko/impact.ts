@@ -16,6 +16,7 @@ export const impactTimeline: ImpactEntry[] = [
   {
     date: "2025.12",
     category: "VTS",
+    images: ["/images/evidence/iala-g1195-vts-english-2025-cover.jpg", "/images/evidence/iala-g1195-vts-english-2025-page.jpg"],
     title: "IALA VTS 관제영어능력 평가지침 제정 주도",
     detail:
       "해양경찰청과 협력해 IALA의 선박교통관제사 영어 구술능력 평가 국제지침 제정을 주도했습니다. 인공지능 기반 평가로는 세계 최초입니다.",
@@ -23,6 +24,7 @@ export const impactTimeline: ImpactEntry[] = [
   {
     date: "2025.10",
     category: "MASS & AI",
+    images: ["/images/evidence/mdpi-mass-risk-2025-cover.jpg", "/images/evidence/mdpi-mass-risk-2025-page.jpg"],
     title: "MASS 훈련·규제 대응 관련 논문 게재",
     detail:
       "'Risk Management Challenges in Maritime Autonomous Surface Ships (MASSs): Training and Regulatory Readiness'를 MDPI Applied Sciences(SCIE)에 공동 게재했습니다.",

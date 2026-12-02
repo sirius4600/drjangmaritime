@@ -16,6 +16,7 @@ export const impactTimeline: ImpactEntry[] = [
   {
     date: "2025.12",
     category: "VTS",
+    images: ["/images/evidence/iala-g1195-vts-english-2025-cover.jpg", "/images/evidence/iala-g1195-vts-english-2025-page.jpg"],
     title: "IALA VTS管制英語能力評価ガイドライン制定を主導",
     detail:
       "海洋警察庁と協力し、IALAの船舶交通管制士向け英語口述能力評価に関する国際ガイドラインの制定を主導した。AIベースの評価としては世界初。",
@@ -23,6 +24,7 @@ export const impactTimeline: ImpactEntry[] = [
   {
     date: "2025.10",
     category: "MASS・AI",
+    images: ["/images/evidence/mdpi-mass-risk-2025-cover.jpg", "/images/evidence/mdpi-mass-risk-2025-page.jpg"],
     title: "MASS訓練・規制対応に関する論文を発表",
     detail:
       "『Risk Management Challenges in Maritime Autonomous Surface Ships (MASSs): Training and Regulatory Readiness』をMDPI Applied Sciences（SCIE）に共著で発表した。",

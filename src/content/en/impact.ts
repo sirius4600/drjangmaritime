@@ -25,6 +25,7 @@ export const impactTimeline: ImpactEntry[] = [
   {
     date: "2025.12",
     category: "VTS",
+    images: ["/images/evidence/iala-g1195-vts-english-2025-cover.jpg", "/images/evidence/iala-g1195-vts-english-2025-page.jpg"],
     title: "Led the IALA VTS English Communication Competency Testing Guideline",
     detail:
       "Worked with the Korea Coast Guard to establish IALA's international guideline for assessing VTS operators' spoken English, the first such standard built on AI-based testing.",
@@ -32,6 +33,7 @@ export const impactTimeline: ImpactEntry[] = [
   {
     date: "2025.10",
     category: "MASS & AI",
+    images: ["/images/evidence/mdpi-mass-risk-2025-cover.jpg", "/images/evidence/mdpi-mass-risk-2025-page.jpg"],
     title: "Published on MASS training and regulatory readiness",
     detail:
       "Co-authored 'Risk Management Challenges in Maritime Autonomous Surface Ships (MASSs): Training and Regulatory Readiness' in MDPI Applied Sciences (SCIE).",
