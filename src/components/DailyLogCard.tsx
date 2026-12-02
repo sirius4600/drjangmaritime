@@ -11,7 +11,8 @@ export function DailyLogCard({
   locale: Locale;
   index?: number;
 }) {
-  const thumbnail = entry.images?.[0];
+  // 사진이 없으면 관련 기사 그림(포스터 등)으로 채워 카드 모양을 맞춘다
+  const thumbnail = entry.images?.[0] ?? entry.articles?.find((x) => x.image)?.image ?? entry.video?.poster;
 
   return (
     <a
