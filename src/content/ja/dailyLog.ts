@@ -2,6 +2,25 @@ import type { DailyLogEntry } from "../en/dailyLog";
 
 export const dailyLogEntries: DailyLogEntry[] = [
   {
+    id: "kmoonshot-smr-kmou-visit-2026-12",
+    date: "2026.12.08",
+    title: "K-ムーンショットSMR船舶チーム、国立韓国海洋大学校 海洋SMR推進団を訪問",
+    excerpt:
+      "K-ムーンショットSMR船舶チームの一員として、国立韓国海洋大学校の海洋SMR推進団を訪れました。練習船「ハンナラ号」と当研修院のシミュレーターを共に見学し、海洋SMR船舶を運航する海技人材の育成が欠かせないという点で意見が一致しました。",
+    location: "国立韓国海洋大学校・韓国海洋水産研修院(釜山)",
+    body: [
+      "12月8日(火)、科学技術情報通信部・NSTのK-ムーンショットSMR船舶チームの一員として、国立韓国海洋大学校の海洋SMR推進団を訪問しました。海事大学館KSAラウンジで開かれたアンカー事業 産学研連携セミナー特別講義「K-ムーンショットSMR船舶ミッション推進計画」に参加し、推進団と今後の協力の方向について話し合いました。",
+      "続いて海洋大学の練習船「ハンナラ号」に乗船して甲板と機関室を見学し、当研修院の操船シミュレーターとタンカー体験シミュレーターも共に見て回りました。",
+      "何よりも、海洋SMR船舶が現実になるためには、それを安全に運航する海技人材を前もって育てなければならないという点に、皆が共感しました。短い時間でしたが、深い対話でした。温かく迎えてくださった海洋SMR推進団の皆さまに感謝いたします。",
+    ],
+    images: [
+      "/images/evidence/kmoonshot-smr-2026-group.jpg",
+      "/images/evidence/kmoonshot-smr-2026-hannara.jpg",
+      "/images/evidence/kmoonshot-smr-2026-hannara-engine.jpg",
+      "/images/evidence/kmoonshot-smr-2026-shiphandling-sim.jpg",
+    ],
+  },
+  {
     id: "south-sea-kcg-appreciation-2026-11",
     date: "2026.11.30",
     title: "海洋警察庁長 感謝状 受賞",

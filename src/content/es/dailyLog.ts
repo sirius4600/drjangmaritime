@@ -2,6 +2,25 @@ import type { DailyLogEntry } from "../en/dailyLog";
 
 export const dailyLogEntries: DailyLogEntry[] = [
   {
+    id: "kmoonshot-smr-kmou-visit-2026-12",
+    date: "2026.12.08",
+    title: "El equipo K-Moonshot de buques SMR visita el Grupo de Impulso SMR Marítimo de la Universidad Marítima y Oceánica de Corea",
+    excerpt:
+      "Como parte del equipo K-Moonshot de buques SMR, visité el Grupo de Impulso SMR Marítimo de la Universidad Marítima y Oceánica de Corea. Recorrimos juntos el buque escuela Hannara y los simuladores de nuestro instituto, y coincidimos en que es imprescindible formar a la gente de mar que operará los buques SMR.",
+    location: "Universidad Marítima y Oceánica de Corea · Instituto Coreano de Tecnología Marítima y Pesquera (Busan)",
+    body: [
+      "El martes 8 de diciembre visité el Grupo de Impulso SMR Marítimo de la Universidad Marítima y Oceánica de Corea como miembro del equipo K-Moonshot de buques SMR (Ministerio de Ciencia y TIC / NST). Asistimos a la conferencia especial del seminario de vinculación industria–universidad–investigación del Programa Ancla, «Plan de la misión K-Moonshot de buques SMR», en el KSA Lounge de la Facultad de Ciencias Marítimas, y conversamos con el grupo sobre cómo colaborar.",
+      "Después subimos al buque escuela Hannara de la universidad para recorrer la cubierta y la sala de máquinas, y visitamos también el simulador de maniobra y el simulador de experiencia en buques tanque de nuestro instituto.",
+      "Sobre todo, todos coincidimos en que, para que los buques SMR se hagan realidad, hay que formar con antelación a la gente de mar que los operará con seguridad. Fue una visita breve, pero una conversación profunda. Mi agradecimiento al Grupo de Impulso SMR Marítimo por su cálida acogida.",
+    ],
+    images: [
+      "/images/evidence/kmoonshot-smr-2026-group.jpg",
+      "/images/evidence/kmoonshot-smr-2026-hannara.jpg",
+      "/images/evidence/kmoonshot-smr-2026-hannara-engine.jpg",
+      "/images/evidence/kmoonshot-smr-2026-shiphandling-sim.jpg",
+    ],
+  },
+  {
     id: "south-sea-kcg-appreciation-2026-11",
     date: "2026.11.30",
     title: "Certificado de agradecimiento del Comisionado General de la Guardia Costera de Corea",

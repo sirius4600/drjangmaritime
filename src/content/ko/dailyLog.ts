@@ -2,6 +2,25 @@ import type { DailyLogEntry } from "../en/dailyLog";
 
 export const dailyLogEntries: DailyLogEntry[] = [
   {
+    id: "kmoonshot-smr-kmou-visit-2026-12",
+    date: "2026.12.08",
+    title: "K-문샷 SMR선박팀, 국립한국해양대학교 해양SMR추진단 방문",
+    excerpt:
+      "K-문샷 SMR선박팀으로 국립한국해양대학교 해양SMR추진단을 찾았습니다. 실습선 한나라호와 우리 연수원 시뮬레이터를 함께 둘러보며, 해양SMR 선박을 운항할 해기인력 육성이 꼭 필요하다는 데 뜻을 모았습니다.",
+    location: "국립한국해양대학교 · 한국해양수산연수원(부산)",
+    body: [
+      "12월 8일(화), 과기부 NST K-문샷 SMR선박팀의 일원으로 국립한국해양대학교 해양SMR추진단을 방문했습니다. 해사대학관 KSA라운지에서 열린 앵커사업 산학연연계세미나 특강 「K-문샷 SMR선박 미션 추진 계획」에 함께하고, 추진단과 앞으로의 협력 방향을 두고 이야기를 나눴습니다.",
+      "이어 해양대 실습선 한나라호에 올라 갑판과 기관실을 둘러보고, 우리 연수원의 선박조종시뮬레이터와 탱커체험시뮬레이터도 함께 살펴보았습니다.",
+      "무엇보다 해양SMR 선박이 현실이 되려면 이를 안전하게 운항할 해기인력을 미리 길러 내야 한다는 데 모두가 공감했습니다. 짧은 시간이었지만 깊이 있는 대화였습니다. 따뜻하게 맞아 주신 해양SMR추진단 여러분께 감사드립니다.",
+    ],
+    images: [
+      "/images/evidence/kmoonshot-smr-2026-group.jpg",
+      "/images/evidence/kmoonshot-smr-2026-hannara.jpg",
+      "/images/evidence/kmoonshot-smr-2026-hannara-engine.jpg",
+      "/images/evidence/kmoonshot-smr-2026-shiphandling-sim.jpg",
+    ],
+  },
+  {
     id: "south-sea-kcg-appreciation-2026-11",
     date: "2026.11.30",
     title: "해양경찰청장 감사장 수상",

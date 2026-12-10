@@ -28,6 +28,25 @@ export interface DailyLogEntry {
 // verified professional milestones; this is the human-interest counterpart.
 export const dailyLogEntries: DailyLogEntry[] = [
   {
+    id: "kmoonshot-smr-kmou-visit-2026-12",
+    date: "2026.12.08",
+    title: "K-Moonshot SMR Ship Team Visits the Maritime SMR Task Force at Korea Maritime & Ocean University",
+    excerpt:
+      "As part of the K-Moonshot SMR Ship team, I visited the Maritime SMR Task Force at Korea Maritime & Ocean University. Touring the training ship Hannara and our institute's simulators together, we agreed on the clear need to train seafarers who will operate SMR-powered ships.",
+    location: "Korea Maritime & Ocean University · Korea Institute of Maritime and Fisheries Technology (Busan)",
+    body: [
+      "On Tuesday, December 8, I visited the Maritime SMR Task Force at Korea Maritime & Ocean University as a member of the K-Moonshot SMR Ship team (Ministry of Science and ICT / NST). We joined the Anchor Program industry–academia–research seminar lecture, \"K-Moonshot SMR Ship Mission Plan,\" in the KSA Lounge of the College of Maritime Sciences, and talked with the task force about how we can work together.",
+      "We then went aboard the university's training ship Hannara to look around the deck and engine room, and also toured our institute's ship-handling simulator and tanker experience simulator.",
+      "Above all, everyone agreed that for SMR-powered ships to become reality, we must train in advance the seafarers who will operate them safely. It was a short visit but a deep conversation. My thanks to the Maritime SMR Task Force for their warm welcome.",
+    ],
+    images: [
+      "/images/evidence/kmoonshot-smr-2026-group.jpg",
+      "/images/evidence/kmoonshot-smr-2026-hannara.jpg",
+      "/images/evidence/kmoonshot-smr-2026-hannara-engine.jpg",
+      "/images/evidence/kmoonshot-smr-2026-shiphandling-sim.jpg",
+    ],
+  },
+  {
     id: "south-sea-kcg-appreciation-2026-11",
     date: "2026.11.30",
     title: "Certificate of Appreciation from the Commissioner General of the Korea Coast Guard",
