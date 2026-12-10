@@ -4,14 +4,14 @@ export const dailyLogEntries: DailyLogEntry[] = [
   {
     id: "kmoonshot-smr-kmou-visit-2026-12",
     date: "2026.12.08",
-    title: "El equipo K-Moonshot de buques SMR visita el Grupo de Impulso SMR Marítimo de la Universidad Marítima y Oceánica de Corea",
+    title: "El Grupo de Impulso SMR Marítimo de la KMOU recibe al equipo K-Moonshot de buques SMR",
     excerpt:
-      "Como parte del equipo K-Moonshot de buques SMR, visité el Grupo de Impulso SMR Marítimo de la Universidad Marítima y Oceánica de Corea. Recorrimos juntos el buque escuela Hannara y los simuladores de nuestro instituto, y coincidimos en que es imprescindible formar a la gente de mar que operará los buques SMR.",
+      "Como miembro del Grupo de Impulso SMR Marítimo de la Universidad Marítima y Oceánica de Corea, recibí al equipo K-Moonshot de buques SMR. Recorrimos juntos el buque escuela Hannara y los simuladores de nuestro instituto, y coincidimos en que es imprescindible formar a la gente de mar que operará los buques SMR.",
     location: "Universidad Marítima y Oceánica de Corea · Instituto Coreano de Tecnología Marítima y Pesquera (Busan)",
     body: [
-      "El martes 8 de diciembre visité el Grupo de Impulso SMR Marítimo de la Universidad Marítima y Oceánica de Corea como miembro del equipo K-Moonshot de buques SMR (Ministerio de Ciencia y TIC / NST). Asistimos a la conferencia especial del seminario de vinculación industria–universidad–investigación del Programa Ancla, «Plan de la misión K-Moonshot de buques SMR», en el KSA Lounge de la Facultad de Ciencias Marítimas, y conversamos con el grupo sobre cómo colaborar.",
-      "Después subimos al buque escuela Hannara de la universidad para recorrer la cubierta y la sala de máquinas, y visitamos también el simulador de maniobra y el simulador de experiencia en buques tanque de nuestro instituto.",
-      "Sobre todo, todos coincidimos en que, para que los buques SMR se hagan realidad, hay que formar con antelación a la gente de mar que los operará con seguridad. Fue una visita breve, pero una conversación profunda. Mi agradecimiento al Grupo de Impulso SMR Marítimo por su cálida acogida.",
+      "El martes 8 de diciembre, como miembro del Grupo de Impulso SMR Marítimo dependiente del rector de la Universidad Marítima y Oceánica de Corea, recibí al equipo K-Moonshot de buques SMR (Ministerio de Ciencia y TIC / NST). Asistimos juntos a la conferencia especial del seminario de vinculación industria–universidad–investigación del Programa Ancla, «Plan de la misión K-Moonshot de buques SMR», en el KSA Lounge de la Facultad de Ciencias Marítimas, y conversamos sobre cómo el grupo y el equipo K-Moonshot pueden unir fuerzas.",
+      "Después subimos con el equipo K-Moonshot al buque escuela Hannara de la universidad para recorrer la cubierta y la sala de máquinas, y visitamos también el simulador de maniobra y el simulador de experiencia en buques tanque de nuestro instituto.",
+      "Sobre todo, todos coincidimos en que, para que los buques SMR se hagan realidad, hay que formar con antelación a la gente de mar que los operará con seguridad. Un solo encuentro fue breve para abordarlo todo, pero espero que cada nueva reunión dé resultados más profundos y sólidos. Mi sincero agradecimiento al equipo K-Moonshot de buques SMR por visitarnos pese a la lluvia y a sus apretadas agendas, y al personal del buque escuela que nos guió por el Hannara.",
     ],
     images: [
       "/images/evidence/kmoonshot-smr-2026-group.jpg",

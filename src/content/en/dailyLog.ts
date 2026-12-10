@@ -30,14 +30,14 @@ export const dailyLogEntries: DailyLogEntry[] = [
   {
     id: "kmoonshot-smr-kmou-visit-2026-12",
     date: "2026.12.08",
-    title: "K-Moonshot SMR Ship Team Visits the Maritime SMR Task Force at Korea Maritime & Ocean University",
+    title: "KMOU Maritime SMR Task Force Welcomes the K-Moonshot SMR Ship Team",
     excerpt:
-      "As part of the K-Moonshot SMR Ship team, I visited the Maritime SMR Task Force at Korea Maritime & Ocean University. Touring the training ship Hannara and our institute's simulators together, we agreed on the clear need to train seafarers who will operate SMR-powered ships.",
+      "As a member of the Maritime SMR Task Force at Korea Maritime & Ocean University, I welcomed the K-Moonshot SMR Ship team. Touring the training ship Hannara and our institute's simulators together, we agreed on the clear need to train seafarers who will operate SMR-powered ships.",
     location: "Korea Maritime & Ocean University · Korea Institute of Maritime and Fisheries Technology (Busan)",
     body: [
-      "On Tuesday, December 8, I visited the Maritime SMR Task Force at Korea Maritime & Ocean University as a member of the K-Moonshot SMR Ship team (Ministry of Science and ICT / NST). We joined the Anchor Program industry–academia–research seminar lecture, \"K-Moonshot SMR Ship Mission Plan,\" in the KSA Lounge of the College of Maritime Sciences, and talked with the task force about how we can work together.",
-      "We then went aboard the university's training ship Hannara to look around the deck and engine room, and also toured our institute's ship-handling simulator and tanker experience simulator.",
-      "Above all, everyone agreed that for SMR-powered ships to become reality, we must train in advance the seafarers who will operate them safely. It was a short visit but a deep conversation. My thanks to the Maritime SMR Task Force for their warm welcome.",
+      "On Tuesday, December 8, as a member of the Maritime SMR Task Force under the President of Korea Maritime & Ocean University, I welcomed the K-Moonshot SMR Ship team (Ministry of Science and ICT / NST). Together we attended the Anchor Program industry–academia–research seminar lecture, \"K-Moonshot SMR Ship Mission Plan,\" in the KSA Lounge of the College of Maritime Sciences, and discussed how the task force and the K-Moonshot team can join forces.",
+      "We then went aboard the university's training ship Hannara with the K-Moonshot team to look around the deck and engine room, and also toured our institute's ship-handling simulator and tanker experience simulator.",
+      "Above all, everyone agreed that for SMR-powered ships to become reality, we must train in advance the seafarers who will operate them safely. One meeting was too short to cover everything, but I expect each further meeting to lead to deeper, more substantial results. My sincere thanks to the K-Moonshot SMR Ship team for visiting despite the rain and their busy schedules, and to the training ship staff who showed us around the Hannara.",
     ],
     images: [
       "/images/evidence/kmoonshot-smr-2026-group.jpg",
