@@ -4,7 +4,7 @@ export const experience: ExperienceEntry[] = [
   {
     period: "2024.07 - 2025.06",
     role: "客員研究員",
-    org: "ミズーリ大学（米国）",
+    org: "ミズーリ大学（MU・米国）",
   },
   {
     period: "2020.09 - 2022.12",
