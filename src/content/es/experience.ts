@@ -41,15 +41,6 @@ export const experience: ExperienceEntry[] = [
     org: "Instituto Coreano de Tecnología Marítima y Pesquera",
     detail:
       "Profesor responsable de la formación en seguridad de buques de pasajeros desde 2001 y de la certificación internacional en VTS desde 2005.",
-    images: [
-      "/images/evidence/passenger-ship-vr-lecture-2026.jpg",
-      "/images/evidence/passenger-ship-vr-training-2026.jpg",
-      "/images/evidence/passenger-ship-incline-trainer-2026.jpg",
-    ],
-    video: {
-      src: "/videos/evidence/passenger-ship-vr-training-2026.mp4",
-      poster: "/images/evidence/passenger-ship-vr-training-2026-poster.jpg",
-    },
   },
   {
     period: "1994.03 - 2001.05",
@@ -139,3 +130,83 @@ export const currentAffiliations: AffiliationEntry[] = [
     period: "2025.10 - actualidad",
   },
 ];
+
+export const passengerTraining: import("../en/experience").PassengerTrainingBlock = {
+  kicker: "2001 – actualidad · Profesor responsable de los cursos de buques de pasaje",
+  title: "Equipos de formación para buques de pasaje del KIMFT",
+  body:
+    "Equipos de práctica de los cursos de buques de pasaje que dirijo como profesor responsable desde 2001. Pulse una tarjeta para ver las fotos y el vídeo de cada equipo.",
+  groups: [
+    {
+      title: "MES: manga vertical",
+      desc: "Los alumnos bajan por la manga vertical sobre la piscina hasta la balsa salvavidas.",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-chute-liferaft.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-chute-entrance.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-chute-sign.jpg" },
+      ],
+    },
+    {
+      title: "MES: rampa inclinada",
+      desc: "Los alumnos se deslizan hasta la plataforma inflable y la balsa salvavidas.",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-slide-overview.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-slide-top.jpg" },
+        { src: "/images/evidence/passenger-ship-mes-slide-2023-poster.jpg", video: "/videos/evidence/passenger-ship-mes-slide-2023.mp4" },
+      ],
+    },
+    {
+      title: "Balsas salvavidas inflables y zafas hidrostáticas",
+      desc: "Paso a paso: zafado automático y manual, lanzamiento, inflado y adrizado de una balsa volcada.",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-liferaft-hru-1.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-liferaft-hru-2.jpg" },
+      ],
+    },
+    {
+      title: "Simulador de guiado y evacuación de pasajeros",
+      desc: "Un pasillo de buque de pasaje para guiar evacuaciones en oscuridad y humo, búsqueda y traslado de heridos.",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-evacuation-room-sign.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-evacuation-room-board.jpg" },
+      ],
+    },
+    {
+      title: "Formación en evacuación de pasajeros con RV",
+      desc: "Práctica repetida guiando a los pasajeros a un lugar seguro en un buque virtual.",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-vr-headset.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-vr-screen.jpg" },
+        { src: "/images/evidence/passenger-ship-vr-training-2026.jpg" },
+        { src: "/images/evidence/passenger-ship-vr-training-2026-poster.jpg", video: "/videos/evidence/passenger-ship-vr-training-2026.mp4" },
+      ],
+    },
+    {
+      title: "Simulador de escora del buque",
+      desc: "Sentir la escora del buque en el propio cuerpo mientras se aprenden las rutas de evacuación.",
+      media: [
+        { src: "/images/evidence/passenger-ship-incline-trainer-2026.jpg" },
+      ],
+    },
+    {
+      title: "Clase del curso de buques de pasaje",
+      desc: "Principios de seguridad y gestión de multitudes antes de las prácticas.",
+      media: [
+        { src: "/images/evidence/passenger-ship-vr-lecture-2026.jpg" },
+      ],
+    },
+    {
+      title: "Señales de seguridad a bordo",
+      desc: "Abandono del buque, uso de mangas y rampas, puesta a flote de balsas, hombre al agua, señales de salvamento y de seguridad.",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-chutes-slides.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-liferaft-launching.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-inflatable-liferafts.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-abandon-ship.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-man-overboard.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-life-saving-signals.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-know-your-signs.jpg" },
+      ],
+    },
+  ],
+};

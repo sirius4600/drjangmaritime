@@ -21,21 +21,25 @@ import {
   experience as experienceEn,
   education as educationEn,
   currentAffiliations as currentAffiliationsEn,
+  passengerTraining as passengerTrainingEn,
 } from "./en/experience";
 import {
   experience as experienceKo,
   education as educationKo,
   currentAffiliations as currentAffiliationsKo,
+  passengerTraining as passengerTrainingKo,
 } from "./ko/experience";
 import {
   experience as experienceJa,
   education as educationJa,
   currentAffiliations as currentAffiliationsJa,
+  passengerTraining as passengerTrainingJa,
 } from "./ja/experience";
 import {
   experience as experienceEs,
   education as educationEs,
   currentAffiliations as currentAffiliationsEs,
+  passengerTraining as passengerTrainingEs,
 } from "./es/experience";
 
 import {
@@ -165,6 +169,7 @@ const bundles = {
     experience: experienceKo,
     education: educationKo,
     currentAffiliations: currentAffiliationsKo,
+    passengerTraining: passengerTrainingKo,
     researchProjects: researchProjectsKo,
     researchThemes: researchThemesKo,
     books: booksKo,
@@ -191,6 +196,7 @@ const bundles = {
     experience: experienceEn,
     education: educationEn,
     currentAffiliations: currentAffiliationsEn,
+    passengerTraining: passengerTrainingEn,
     researchProjects: researchProjectsEn,
     researchThemes: researchThemesEn,
     books: booksEn,
@@ -217,6 +223,7 @@ const bundles = {
     experience: experienceJa,
     education: educationJa,
     currentAffiliations: currentAffiliationsJa,
+    passengerTraining: passengerTrainingJa,
     researchProjects: researchProjectsJa,
     researchThemes: researchThemesJa,
     books: booksJa,
@@ -243,6 +250,7 @@ const bundles = {
     experience: experienceEs,
     education: educationEs,
     currentAffiliations: currentAffiliationsEs,
+    passengerTraining: passengerTrainingEs,
     researchProjects: researchProjectsEs,
     researchThemes: researchThemesEs,
     books: booksEs,

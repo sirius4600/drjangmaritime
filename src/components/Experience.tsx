@@ -4,10 +4,12 @@ import { getUiDictionary } from "@/i18n/ui";
 import { Container } from "./Container";
 import { EvidencePhotos } from "./EvidencePhotos";
 import { EvidenceGallery } from "./EvidenceGallery";
+import { PassengerTraining } from "./PassengerTraining";
 
 export function Experience({ locale }: { locale: Locale }) {
   const ui = getUiDictionary(locale);
-  const { experience, education, currentAffiliations } = getContent(locale);
+  const { experience, education, currentAffiliations, passengerTraining } =
+    getContent(locale);
 
   return (
     <section id="experience" className="py-20 md:py-28">
@@ -111,6 +113,8 @@ export function Experience({ locale }: { locale: Locale }) {
             </div>
           </div>
         </div>
+
+        <PassengerTraining block={passengerTraining} locale={locale} />
       </Container>
     </section>
   );

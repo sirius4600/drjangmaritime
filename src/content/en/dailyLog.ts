@@ -28,47 +28,6 @@ export interface DailyLogEntry {
 // verified professional milestones; this is the human-interest counterpart.
 export const dailyLogEntries: DailyLogEntry[] = [
   {
-    id: "passenger-ship-training-facilities-2026-12",
-    date: "2026.12.10",
-    title: "Inside KIMFT's Passenger Ship Training Facilities",
-    excerpt:
-      "An overview of the training facilities behind the passenger ship course I have led since 2001: marine evacuation systems (chute and slide), liferafts, a passenger guidance and evacuation trainer, and VR evacuation training, where trainees learn by doing.",
-    location: "Korea Institute of Maritime and Fisheries Technology (Busan)",
-    body: [
-      "Here is an overview of the hands-on training facilities used in the passenger ship course I have led as responsible professor since 2001. The photos and video were taken at the institute's training ground in February 2023.",
-      "First, the marine evacuation systems (MES). Above the training pool we have both a vertical chute and an angled slide, each connected to an inflatable platform and liferaft below. Trainees put on lifejackets, remove shoes and sharp objects, and make the descent themselves. The attached video shows a ride down the angled slide into the liferaft, filmed from the trainee's point of view.",
-      "Inflatable liferafts with hydrostatic release units (HRUs) sit in cradles just as they would on board, so trainees can work through the full sequence: automatic and manual release, launching, tugging the painter to inflate, and righting a capsized raft.",
-      "The passenger guidance and evacuation trainer (14,700 × 6,500 mm, 10–20 trainees per session) is modelled on a passenger ship corridor. It is used to practise guiding passengers zone by zone to the muster station in blackout and fire-smoke conditions, moving through a listing passageway, searching for people left behind, and transferring casualties.",
-      "In VR evacuation training, trainees wear a headset and repeatedly practise leading lifejacketed passengers to safety aboard a virtual passenger ship. Scenarios that are hard to recreate physically can be experienced again and again.",
-      "The training-ground walls carry the same instruction panels found on real ships (abandon ship, using chutes and slides, liferaft launching and post-launch procedures, man overboard, life-saving signals, and safety signs), so nothing looks unfamiliar when trainees step aboard.",
-      "In my view, passenger ship safety comes down to the actions crew members remember with their bodies in a critical moment. I will keep refining the course so these facilities translate into the competence needed at sea.",
-    ],
-    images: [
-      "/images/evidence/passenger-ship-facility-2023-mes-chute-liferaft.jpg",
-      "/images/evidence/passenger-ship-facility-2023-mes-slide-overview.jpg",
-      "/images/evidence/passenger-ship-facility-2023-mes-slide-top.jpg",
-      "/images/evidence/passenger-ship-facility-2023-mes-chute-entrance.jpg",
-      "/images/evidence/passenger-ship-facility-2023-mes-chute-sign.jpg",
-      "/images/evidence/passenger-ship-facility-2023-liferaft-hru-1.jpg",
-      "/images/evidence/passenger-ship-facility-2023-liferaft-hru-2.jpg",
-      "/images/evidence/passenger-ship-facility-2023-evacuation-room-sign.jpg",
-      "/images/evidence/passenger-ship-facility-2023-evacuation-room-board.jpg",
-      "/images/evidence/passenger-ship-facility-2023-vr-headset.jpg",
-      "/images/evidence/passenger-ship-facility-2023-vr-screen.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-chutes-slides.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-liferaft-launching.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-inflatable-liferafts.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-abandon-ship.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-man-overboard.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-life-saving-signals.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-know-your-signs.jpg",
-    ],
-    video: {
-      src: "/videos/evidence/passenger-ship-mes-slide-2023.mp4",
-      poster: "/images/evidence/passenger-ship-mes-slide-2023-poster.jpg",
-    },
-  },
-  {
     id: "kmoonshot-smr-kmou-visit-2026-12",
     date: "2026.12.08",
     title: "KMOU Maritime SMR Task Force Welcomes the K-Moonshot SMR Ship Team",

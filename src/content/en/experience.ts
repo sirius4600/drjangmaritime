@@ -47,15 +47,6 @@ export const experience: ExperienceEntry[] = [
     org: "Korea Institute of Maritime and Fisheries Technology",
     detail:
       "Responsible professor for passenger-ship safety and VTS international certification training since 2001 and 2005 respectively.",
-    images: [
-      "/images/evidence/passenger-ship-vr-lecture-2026.jpg",
-      "/images/evidence/passenger-ship-vr-training-2026.jpg",
-      "/images/evidence/passenger-ship-incline-trainer-2026.jpg",
-    ],
-    video: {
-      src: "/videos/evidence/passenger-ship-vr-training-2026.mp4",
-      poster: "/images/evidence/passenger-ship-vr-training-2026-poster.jpg",
-    },
   },
   {
     period: "1994.03 - 2001.05",
@@ -152,3 +143,94 @@ export const currentAffiliations: AffiliationEntry[] = [
     period: "2025.10 - present",
   },
 ];
+
+export interface PassengerTrainingBlock {
+  kicker: string;
+  title: string;
+  body: string;
+  groups: {
+    title: string;
+    desc: string;
+    media: { src: string; video?: string }[];
+  }[];
+}
+
+export const passengerTraining: PassengerTrainingBlock = {
+  kicker: "2001 – present · Responsible professor, passenger-ship courses",
+  title: "KIMFT Passenger Ship Training Equipment",
+  body:
+    "Hands-on training equipment used in the passenger-ship courses I have led as responsible professor since 2001. Tap a card to see that equipment's photos and video.",
+  groups: [
+    {
+      title: "MES vertical chute",
+      desc: "Trainees descend the vertical chute over the pool into the liferaft below.",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-chute-liferaft.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-chute-entrance.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-chute-sign.jpg" },
+      ],
+    },
+    {
+      title: "MES inclined slide",
+      desc: "Trainees slide down to the inflatable platform and liferaft.",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-slide-overview.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-slide-top.jpg" },
+        { src: "/images/evidence/passenger-ship-mes-slide-2023-poster.jpg", video: "/videos/evidence/passenger-ship-mes-slide-2023.mp4" },
+      ],
+    },
+    {
+      title: "Inflatable liferafts & hydrostatic release units",
+      desc: "Step by step: automatic and manual release, launching, inflating and righting a capsized raft.",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-liferaft-hru-1.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-liferaft-hru-2.jpg" },
+      ],
+    },
+    {
+      title: "Passenger guidance & evacuation trainer",
+      desc: "A mock passenger-ship corridor for guiding evacuation in darkness and smoke, search and casualty transfer.",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-evacuation-room-sign.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-evacuation-room-board.jpg" },
+      ],
+    },
+    {
+      title: "VR passenger evacuation training",
+      desc: "Repeated practice leading passengers to safety on a virtual passenger ship.",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-vr-headset.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-vr-screen.jpg" },
+        { src: "/images/evidence/passenger-ship-vr-training-2026.jpg" },
+        { src: "/images/evidence/passenger-ship-vr-training-2026-poster.jpg", video: "/videos/evidence/passenger-ship-vr-training-2026.mp4" },
+      ],
+    },
+    {
+      title: "Ship-heel (inclination) trainer",
+      desc: "Feel a heeling ship first-hand while learning evacuation routes.",
+      media: [
+        { src: "/images/evidence/passenger-ship-incline-trainer-2026.jpg" },
+      ],
+    },
+    {
+      title: "Passenger-ship course lecture",
+      desc: "Principles of passenger-ship safety and crowd management before hands-on drills.",
+      media: [
+        { src: "/images/evidence/passenger-ship-vr-lecture-2026.jpg" },
+      ],
+    },
+    {
+      title: "Shipboard safety signs",
+      desc: "Abandon ship, chute/slide use, liferaft launching, man overboard, life-saving signals, safety signs.",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-chutes-slides.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-liferaft-launching.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-inflatable-liferafts.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-abandon-ship.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-man-overboard.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-life-saving-signals.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-know-your-signs.jpg" },
+      ],
+    },
+  ],
+};

@@ -2,47 +2,6 @@ import type { DailyLogEntry } from "../en/dailyLog";
 
 export const dailyLogEntries: DailyLogEntry[] = [
   {
-    id: "passenger-ship-training-facilities-2026-12",
-    date: "2026.12.10",
-    title: "한국해양수산연수원 여객선 교육 시설을 소개합니다",
-    excerpt:
-      "2001년부터 책임교수로 맡아 온 여객선 교육과정의 훈련 시설을 정리했습니다. 해상탈출장비(슈트·슬라이드), 구명뗏목, 여객유도 및 대피 훈련장비, VR 여객 대피 훈련까지, 교육생이 직접 몸으로 익히는 현장입니다.",
-    location: "한국해양수산연수원(부산)",
-    body: [
-      "2001년부터 책임교수로 맡아 온 여객선 교육과정에서 교육생들이 실제로 몸으로 익히는 훈련 시설을 한자리에 정리해 소개합니다. 사진과 영상은 2023년 2월 연수원 훈련장에서 촬영한 것입니다.",
-      "먼저 해상탈출장비(MES)입니다. 수조 위에 수직형 슈트와 경사형 슬라이드 두 가지를 갖추고, 아래쪽 팽창식 플랫폼·구명뗏목과 연결해 두었습니다. 교육생은 구명조끼를 입고 신발과 날카로운 물건을 벗어 둔 뒤 직접 내려가 봅니다. 함께 올린 영상은 경사형 슬라이드를 타고 구명뗏목까지 내려가는 장면을 내려가는 사람의 눈높이에서 찍은 것입니다.",
-      "거치대에는 수압이탈장치(HRU)를 단 팽창식 구명뗏목이 실제 선박처럼 설치되어 있어, 자동·수동 이탈부터 투하, 페인터를 당겨 팽창시키는 과정, 뒤집힌 구명뗏목을 바로 세우는 방법까지 순서대로 익힐 수 있습니다.",
-      "여객유도 및 대피 훈련장비(14,700 × 6,500 mm, 한 번에 10~20명)는 여객선 복도를 본떠 만든 시설입니다. 전원과 햇빛이 끊긴 암흑 상황이나 화재 연기 속에서 구역별로 여객을 비상집합장소까지 유도하는 훈련, 기울어진 통로를 지나는 훈련, 남아 있는 사람을 찾는 수색 훈련, 환자 이송 훈련을 합니다.",
-      "VR 여객 대피 훈련에서는 헤드셋을 쓰고 가상의 여객선 위에서 구명조끼를 입은 승객들을 안전한 곳으로 이끄는 상황을 반복해서 연습합니다. 실제로 재현하기 어려운 장면도 몇 번이고 다시 경험해 볼 수 있다는 점이 큰 장점입니다.",
-      "훈련장 벽에는 실제 선박에 붙는 것과 같은 안내판(퇴선, 탈출 슈트·슬라이드 사용법, 구명뗏목 진수와 진수 후 조치, 익수자 대응, 인명구조신호, 안전표지)을 붙여 두어, 교육생들이 배에 올랐을 때 낯설지 않도록 했습니다.",
-      "여객선의 안전은 위급한 순간 승무원이 몸으로 기억하는 동작에서 갈린다고 생각합니다. 앞으로도 이 시설들이 현장에 꼭 필요한 역량으로 이어지도록 교육을 다듬어 가겠습니다.",
-    ],
-    images: [
-      "/images/evidence/passenger-ship-facility-2023-mes-chute-liferaft.jpg",
-      "/images/evidence/passenger-ship-facility-2023-mes-slide-overview.jpg",
-      "/images/evidence/passenger-ship-facility-2023-mes-slide-top.jpg",
-      "/images/evidence/passenger-ship-facility-2023-mes-chute-entrance.jpg",
-      "/images/evidence/passenger-ship-facility-2023-mes-chute-sign.jpg",
-      "/images/evidence/passenger-ship-facility-2023-liferaft-hru-1.jpg",
-      "/images/evidence/passenger-ship-facility-2023-liferaft-hru-2.jpg",
-      "/images/evidence/passenger-ship-facility-2023-evacuation-room-sign.jpg",
-      "/images/evidence/passenger-ship-facility-2023-evacuation-room-board.jpg",
-      "/images/evidence/passenger-ship-facility-2023-vr-headset.jpg",
-      "/images/evidence/passenger-ship-facility-2023-vr-screen.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-chutes-slides.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-liferaft-launching.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-inflatable-liferafts.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-abandon-ship.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-man-overboard.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-life-saving-signals.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-know-your-signs.jpg",
-    ],
-    video: {
-      src: "/videos/evidence/passenger-ship-mes-slide-2023.mp4",
-      poster: "/images/evidence/passenger-ship-mes-slide-2023-poster.jpg",
-    },
-  },
-  {
     id: "kmoonshot-smr-kmou-visit-2026-12",
     date: "2026.12.08",
     title: "국립한국해양대학교 해양SMR추진단, K-문샷 SMR선박팀을 맞이하다",

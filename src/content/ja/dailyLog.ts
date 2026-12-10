@@ -2,47 +2,6 @@ import type { DailyLogEntry } from "../en/dailyLog";
 
 export const dailyLogEntries: DailyLogEntry[] = [
   {
-    id: "passenger-ship-training-facilities-2026-12",
-    date: "2026.12.10",
-    title: "韓国海洋水産研修院の旅客船教育施設のご紹介",
-    excerpt:
-      "2001年から責任教授を務める旅客船教育課程の訓練施設をまとめました。海上脱出装置(シュート・スライド)、救命いかだ、旅客誘導・避難訓練装置、VR旅客避難訓練など、受講生が体で覚える現場です。",
-    location: "韓国海洋水産研修院(釜山)",
-    body: [
-      "2001年から責任教授を務めている旅客船教育課程で、受講生が実際に体を使って身につける訓練施設をまとめてご紹介します。写真と動画は2023年2月に研修院の訓練場で撮影したものです。",
-      "まず海上脱出装置(MES)です。訓練用水槽の上に垂直型シュートと傾斜型スライドの2種類を備え、下の膨張式プラットフォーム・救命いかだにつないでいます。受講生は救命胴衣を着用し、靴や鋭利な物を外してから自ら降下します。添付の動画は、傾斜型スライドで救命いかだまで降りる様子を降下する人の目線で撮影したものです。",
-      "架台には水圧離脱装置(HRU)付きの膨張式救命いかだが実船と同じように設置されており、自動・手動離脱から投下、もやい索を引いての膨張、転覆したいかだの復正まで、順を追って練習できます。",
-      "旅客誘導・避難訓練装置(14,700 × 6,500 mm、1回10~20名)は旅客船の通路を模した施設です。停電や日光が遮られた暗闇、火災の煙の中で区域ごとに旅客を非常集合場所へ誘導する訓練、傾いた通路を移動する訓練、残留者の捜索訓練、傷病者の搬送訓練を行います。",
-      "VR旅客避難訓練では、ヘッドセットを着けて仮想の旅客船上で救命胴衣を着た乗客を安全な場所へ導く場面を繰り返し練習します。実際には再現しにくい状況も何度でも体験できるのが大きな利点です。",
-      "訓練場の壁には実船と同じ案内板(退船、脱出シュート・スライドの使い方、救命いかだの進水と進水後の措置、落水者対応、救命信号、安全標識)を掲示し、乗船したときに戸惑わないようにしています。",
-      "旅客船の安全は、緊急時に乗組員が体で覚えている動作にかかっていると考えています。これからもこれらの施設が現場で必要な力につながるよう、教育を磨いてまいります。",
-    ],
-    images: [
-      "/images/evidence/passenger-ship-facility-2023-mes-chute-liferaft.jpg",
-      "/images/evidence/passenger-ship-facility-2023-mes-slide-overview.jpg",
-      "/images/evidence/passenger-ship-facility-2023-mes-slide-top.jpg",
-      "/images/evidence/passenger-ship-facility-2023-mes-chute-entrance.jpg",
-      "/images/evidence/passenger-ship-facility-2023-mes-chute-sign.jpg",
-      "/images/evidence/passenger-ship-facility-2023-liferaft-hru-1.jpg",
-      "/images/evidence/passenger-ship-facility-2023-liferaft-hru-2.jpg",
-      "/images/evidence/passenger-ship-facility-2023-evacuation-room-sign.jpg",
-      "/images/evidence/passenger-ship-facility-2023-evacuation-room-board.jpg",
-      "/images/evidence/passenger-ship-facility-2023-vr-headset.jpg",
-      "/images/evidence/passenger-ship-facility-2023-vr-screen.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-chutes-slides.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-liferaft-launching.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-inflatable-liferafts.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-abandon-ship.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-man-overboard.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-life-saving-signals.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-know-your-signs.jpg",
-    ],
-    video: {
-      src: "/videos/evidence/passenger-ship-mes-slide-2023.mp4",
-      poster: "/images/evidence/passenger-ship-mes-slide-2023-poster.jpg",
-    },
-  },
-  {
     id: "kmoonshot-smr-kmou-visit-2026-12",
     date: "2026.12.08",
     title: "国立韓国海洋大学校 海洋SMR推進団、K-ムーンショットSMR船舶チームを迎える",

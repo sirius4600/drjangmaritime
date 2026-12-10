@@ -2,47 +2,6 @@ import type { DailyLogEntry } from "../en/dailyLog";
 
 export const dailyLogEntries: DailyLogEntry[] = [
   {
-    id: "passenger-ship-training-facilities-2026-12",
-    date: "2026.12.10",
-    title: "Las instalaciones de formación para buques de pasaje del KIMFT",
-    excerpt:
-      "Un repaso a las instalaciones del curso de buques de pasaje que dirijo desde 2001: sistemas de evacuación marina (manga y tobogán), balsas salvavidas, un simulador de guía y evacuación de pasajeros y formación de evacuación en realidad virtual, donde se aprende haciendo.",
-    location: "Instituto Coreano de Tecnología Marítima y Pesquera (Busan)",
-    body: [
-      "Presento aquí las instalaciones prácticas del curso de buques de pasaje que dirijo como profesor responsable desde 2001. Las fotos y el vídeo se tomaron en el área de entrenamiento del instituto en febrero de 2023.",
-      "Primero, los sistemas de evacuación marina (MES). Sobre la piscina de entrenamiento contamos con una manga vertical y un tobogán inclinado, conectados a una plataforma inflable y a una balsa salvavidas. Los alumnos se ponen el chaleco salvavidas, se quitan el calzado y los objetos punzantes, y realizan el descenso ellos mismos. El vídeo adjunto muestra un descenso por el tobogán hasta la balsa, grabado desde la perspectiva del alumno.",
-      "Las balsas salvavidas inflables con unidad de zafa hidrostática (HRU) están instaladas en sus soportes como a bordo, de modo que se puede practicar toda la secuencia: zafa automática y manual, lanzamiento, tirar de la boza para inflarla y adrizar una balsa volcada.",
-      "El simulador de guía y evacuación de pasajeros (14.700 × 6.500 mm, de 10 a 20 alumnos por sesión) reproduce un pasillo de buque de pasaje. Allí se practica guiar a los pasajeros por zonas hasta el punto de reunión en oscuridad total y con humo de incendio, desplazarse por un pasillo escorado, buscar a personas rezagadas y trasladar heridos.",
-      "En la formación de evacuación con realidad virtual, los alumnos usan un visor y practican una y otra vez cómo conducir a pasajeros con chaleco salvavidas a un lugar seguro en un buque virtual. Situaciones difíciles de recrear físicamente pueden repetirse tantas veces como sea necesario.",
-      "Las paredes del área de entrenamiento muestran los mismos paneles que llevan los buques reales (abandono del buque, uso de mangas y toboganes, lanzamiento de balsas y procedimientos posteriores, hombre al agua, señales de salvamento y señales de seguridad), para que nada resulte extraño al subir a bordo.",
-      "A mi juicio, la seguridad de un buque de pasaje depende de los gestos que la tripulación recuerda con el cuerpo en el momento crítico. Seguiré perfeccionando el curso para que estas instalaciones se traduzcan en la competencia que se necesita en el mar.",
-    ],
-    images: [
-      "/images/evidence/passenger-ship-facility-2023-mes-chute-liferaft.jpg",
-      "/images/evidence/passenger-ship-facility-2023-mes-slide-overview.jpg",
-      "/images/evidence/passenger-ship-facility-2023-mes-slide-top.jpg",
-      "/images/evidence/passenger-ship-facility-2023-mes-chute-entrance.jpg",
-      "/images/evidence/passenger-ship-facility-2023-mes-chute-sign.jpg",
-      "/images/evidence/passenger-ship-facility-2023-liferaft-hru-1.jpg",
-      "/images/evidence/passenger-ship-facility-2023-liferaft-hru-2.jpg",
-      "/images/evidence/passenger-ship-facility-2023-evacuation-room-sign.jpg",
-      "/images/evidence/passenger-ship-facility-2023-evacuation-room-board.jpg",
-      "/images/evidence/passenger-ship-facility-2023-vr-headset.jpg",
-      "/images/evidence/passenger-ship-facility-2023-vr-screen.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-chutes-slides.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-liferaft-launching.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-inflatable-liferafts.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-abandon-ship.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-man-overboard.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-life-saving-signals.jpg",
-      "/images/evidence/passenger-ship-facility-2023-poster-know-your-signs.jpg",
-    ],
-    video: {
-      src: "/videos/evidence/passenger-ship-mes-slide-2023.mp4",
-      poster: "/images/evidence/passenger-ship-mes-slide-2023-poster.jpg",
-    },
-  },
-  {
     id: "kmoonshot-smr-kmou-visit-2026-12",
     date: "2026.12.08",
     title: "El Grupo de Impulso SMR Marítimo de la KMOU recibe al equipo K-Moonshot de buques SMR",

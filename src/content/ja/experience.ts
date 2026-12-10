@@ -40,15 +40,6 @@ export const experience: ExperienceEntry[] = [
     org: "韓国海洋水産研修院",
     detail:
       "2001年より旅客船教育課程、2005年より船舶交通管制士（VTS）国際資格認証教育課程の責任教授を務めている。",
-    images: [
-      "/images/evidence/passenger-ship-vr-lecture-2026.jpg",
-      "/images/evidence/passenger-ship-vr-training-2026.jpg",
-      "/images/evidence/passenger-ship-incline-trainer-2026.jpg",
-    ],
-    video: {
-      src: "/videos/evidence/passenger-ship-vr-training-2026.mp4",
-      poster: "/images/evidence/passenger-ship-vr-training-2026-poster.jpg",
-    },
   },
   {
     period: "1994.03 - 2001.05",
@@ -137,3 +128,83 @@ export const currentAffiliations: AffiliationEntry[] = [
     period: "2025.10 - 現在",
   },
 ];
+
+export const passengerTraining: import("../en/experience").PassengerTrainingBlock = {
+  kicker: "2001 – 現在 · 旅客船教育課程 責任教授",
+  title: "韓国海洋水産研修院 旅客船教育 訓練装備",
+  body:
+    "2001年から責任教授として担当している旅客船教育課程で、受講生が体で身につける訓練装備です。カードを押すと装備ごとの写真と映像が見られます。",
+  groups: [
+    {
+      title: "海上脱出装置(MES) 垂直シュート",
+      desc: "水槽の上の垂直シュートで下の救命いかだまで実際に降ります。",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-chute-liferaft.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-chute-entrance.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-chute-sign.jpg" },
+      ],
+    },
+    {
+      title: "海上脱出装置(MES) 傾斜スライド",
+      desc: "傾斜スライドで膨張式プラットフォーム・救命いかだへ降ります。",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-slide-overview.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-slide-top.jpg" },
+        { src: "/images/evidence/passenger-ship-mes-slide-2023-poster.jpg", video: "/videos/evidence/passenger-ship-mes-slide-2023.mp4" },
+      ],
+    },
+    {
+      title: "膨張式救命いかだ・水圧離脱装置",
+      desc: "自動・手動離脱、投下、膨張、転覆したいかだの復正まで順に習得します。",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-liferaft-hru-1.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-liferaft-hru-2.jpg" },
+      ],
+    },
+    {
+      title: "旅客誘導・避難訓練装置",
+      desc: "旅客船の通路を模した施設で、暗闇・煙の中の避難誘導、捜索、傷病者搬送を訓練します。",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-evacuation-room-sign.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-evacuation-room-board.jpg" },
+      ],
+    },
+    {
+      title: "VR旅客避難訓練",
+      desc: "仮想の旅客船で乗客を安全な場所へ導く状況を繰り返し練習します。",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-vr-headset.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-vr-screen.jpg" },
+        { src: "/images/evidence/passenger-ship-vr-training-2026.jpg" },
+        { src: "/images/evidence/passenger-ship-vr-training-2026-poster.jpg", video: "/videos/evidence/passenger-ship-vr-training-2026.mp4" },
+      ],
+    },
+    {
+      title: "船体傾斜体験訓練装置",
+      desc: "船が傾いた状態を体で感じながら避難動線を身につけます。",
+      media: [
+        { src: "/images/evidence/passenger-ship-incline-trainer-2026.jpg" },
+      ],
+    },
+    {
+      title: "旅客船教育課程の講義",
+      desc: "実地訓練の前に旅客船安全と群衆管理の原理を学びます。",
+      media: [
+        { src: "/images/evidence/passenger-ship-vr-lecture-2026.jpg" },
+      ],
+    },
+    {
+      title: "船舶安全案内板",
+      desc: "退船、シュート・スライドの使用、救命いかだの進水、落水者対応、救命信号、安全標識。",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-chutes-slides.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-liferaft-launching.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-inflatable-liferafts.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-abandon-ship.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-man-overboard.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-life-saving-signals.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-know-your-signs.jpg" },
+      ],
+    },
+  ],
+};

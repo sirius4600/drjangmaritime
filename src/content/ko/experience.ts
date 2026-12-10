@@ -40,15 +40,6 @@ export const experience: ExperienceEntry[] = [
     org: "한국해양수산연수원",
     detail:
       "2001년부터 여객선 교육과정, 2005년부터 선박교통관제사(VTS) 국제자격인증교육과정 책임교수를 맡고 있습니다.",
-    images: [
-      "/images/evidence/passenger-ship-vr-lecture-2026.jpg",
-      "/images/evidence/passenger-ship-vr-training-2026.jpg",
-      "/images/evidence/passenger-ship-incline-trainer-2026.jpg",
-    ],
-    video: {
-      src: "/videos/evidence/passenger-ship-vr-training-2026.mp4",
-      poster: "/images/evidence/passenger-ship-vr-training-2026-poster.jpg",
-    },
   },
   {
     period: "1994.03 - 2001.05",
@@ -137,3 +128,83 @@ export const currentAffiliations: AffiliationEntry[] = [
     period: "2025.10 - 현재",
   },
 ];
+
+export const passengerTraining: import("../en/experience").PassengerTrainingBlock = {
+  kicker: "2001 – 현재 · 여객선 교육과정 책임교수",
+  title: "한국해양수산연수원 여객선 교육 훈련장비",
+  body:
+    "2001년부터 책임교수로 맡아 온 여객선 교육과정에서 교육생이 직접 몸으로 익히는 훈련장비입니다. 카드를 누르면 장비별 사진과 영상을 볼 수 있습니다.",
+  groups: [
+    {
+      title: "해상탈출장비(MES) 수직형 슈트",
+      desc: "수조 위 수직 슈트로 아래 구명뗏목까지 직접 내려갑니다.",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-chute-liferaft.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-chute-entrance.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-chute-sign.jpg" },
+      ],
+    },
+    {
+      title: "해상탈출장비(MES) 경사형 슬라이드",
+      desc: "경사 슬라이드를 타고 팽창식 플랫폼·구명뗏목으로 내려갑니다.",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-slide-overview.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-mes-slide-top.jpg" },
+        { src: "/images/evidence/passenger-ship-mes-slide-2023-poster.jpg", video: "/videos/evidence/passenger-ship-mes-slide-2023.mp4" },
+      ],
+    },
+    {
+      title: "팽창식 구명뗏목·수압이탈장치",
+      desc: "자동·수동 이탈, 투하, 팽창, 뒤집힌 뗏목 바로 세우기까지 순서대로 익힙니다.",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-liferaft-hru-1.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-liferaft-hru-2.jpg" },
+      ],
+    },
+    {
+      title: "여객유도 및 대피 훈련장비",
+      desc: "여객선 복도를 본뜬 시설에서 암흑·연기 속 대피 유도, 수색, 환자 이송을 훈련합니다.",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-evacuation-room-sign.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-evacuation-room-board.jpg" },
+      ],
+    },
+    {
+      title: "VR 여객 대피 훈련",
+      desc: "가상 여객선에서 승객을 안전한 곳으로 이끄는 상황을 반복해 연습합니다.",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-vr-headset.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-vr-screen.jpg" },
+        { src: "/images/evidence/passenger-ship-vr-training-2026.jpg" },
+        { src: "/images/evidence/passenger-ship-vr-training-2026-poster.jpg", video: "/videos/evidence/passenger-ship-vr-training-2026.mp4" },
+      ],
+    },
+    {
+      title: "선체 경사 체험 훈련장비",
+      desc: "배가 기울어진 상태를 몸으로 느끼며 대피 동선을 익힙니다.",
+      media: [
+        { src: "/images/evidence/passenger-ship-incline-trainer-2026.jpg" },
+      ],
+    },
+    {
+      title: "여객선 교육과정 강의",
+      desc: "현장 훈련에 앞서 여객선 안전과 군중관리 원리를 배웁니다.",
+      media: [
+        { src: "/images/evidence/passenger-ship-vr-lecture-2026.jpg" },
+      ],
+    },
+    {
+      title: "선박 안전 안내판",
+      desc: "퇴선, 슈트·슬라이드 사용, 구명뗏목 진수, 익수자 대응, 인명구조신호, 안전표지.",
+      media: [
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-chutes-slides.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-liferaft-launching.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-inflatable-liferafts.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-abandon-ship.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-man-overboard.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-life-saving-signals.jpg" },
+        { src: "/images/evidence/passenger-ship-facility-2023-poster-know-your-signs.jpg" },
+      ],
+    },
+  ],
+};
