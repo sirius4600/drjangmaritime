@@ -28,15 +28,11 @@ export const awards = [
     year: "2009",
     title: "한국해양수산연수원장 표창",
   },
+  // One certificate only: dated 2026.9.10, handed over 2026.11.30. Do not list twice.
   {
     year: "2026",
     title: "해양경찰청장 감사장",
-    reason: "해양경찰 발전 공헌 · 제73주년 해양경찰의 날 (2026.9.10)",
-  },
-  {
-    year: "2026",
-    title: "해양경찰청장 감사장",
-    reason: "남해지방해양경찰청에서 수여 · 정책자문위원회 임시회의 (2026.11.30)",
+    reason: "해양경찰 업무발전 기여 · 제73주년 해양경찰의 날 (2026.9.10)",
   },
   {
     year: "2021",

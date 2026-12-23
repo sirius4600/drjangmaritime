@@ -60,6 +60,7 @@ export const dailyLogEntries: DailyLogEntry[] = [
     ],
     images: [
       "/images/evidence/south-sea-kcg-appreciation-2026-award.jpg",
+      "/images/evidence/south-sea-kcg-appreciation-2026-certificate.jpg",
       "/images/evidence/south-sea-kcg-appreciation-2026-group.jpg",
     ],
   },

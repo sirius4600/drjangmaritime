@@ -26,15 +26,11 @@ export const awards = [
     year: "2009",
     title: "韓国海洋水産研修院長表彰",
   },
+  // One certificate only: dated 2026.9.10, handed over 2026.11.30. Do not list twice.
   {
     year: "2026",
     title: "海洋警察庁長官感謝状",
-    reason: "海洋警察の発展への貢献 · 第73周年 海洋警察の日 (2026.9.10)",
-  },
-  {
-    year: "2026",
-    title: "海洋警察庁長官感謝状",
-    reason: "南海地方海洋警察庁にて授与 · 政策諮問委員会 臨時会議 (2026.11.30)",
+    reason: "海洋警察の業務発展への貢献 · 第73周年 海洋警察の日 (2026.9.10)",
   },
   {
     year: "2021",

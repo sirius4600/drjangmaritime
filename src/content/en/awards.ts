@@ -29,15 +29,11 @@ export const awards = [
     year: "2009",
     title: "Commendation, President of the Korea Institute of Maritime and Fisheries Technology (KIMFT)",
   },
+  // One certificate only: dated 2026.9.10, handed over 2026.11.30. Do not list twice.
   {
     year: "2026",
     title: "Citation, Commissioner General of the Korea Coast Guard",
-    reason: "Contribution to the development of the Korea Coast Guard · 73rd Korea Coast Guard Day (Sep 10, 2026)",
-  },
-  {
-    year: "2026",
-    title: "Citation, Commissioner General of the Korea Coast Guard",
-    reason: "Presented at the South Sea Regional Coast Guard · Policy Advisory Committee extraordinary meeting (Nov 30, 2026)",
+    reason: "Contribution to the advancement of Korea Coast Guard operations · 73rd Korea Coast Guard Day (Sep 10, 2026)",
   },
   {
     year: "2021",

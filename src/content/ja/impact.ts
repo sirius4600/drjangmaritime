@@ -67,6 +67,7 @@ export const impactTimeline: ImpactEntry[] = [
       "南海地方海洋警察庁 政策諮問委員会 臨時会議（2026.11.30）で、海洋警察庁長より感謝状をいただきました。2018年から南海地方海洋警察庁の政策諮問委員として、海洋警察の政策と現場を支援してきた活動への感謝の意です。",
     images: [
       "/images/evidence/south-sea-kcg-appreciation-2026-award.jpg",
+      "/images/evidence/south-sea-kcg-appreciation-2026-certificate.jpg",
       "/images/evidence/south-sea-kcg-appreciation-2026-group.jpg",
     ],
   },

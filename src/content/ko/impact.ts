@@ -67,6 +67,7 @@ export const impactTimeline: ImpactEntry[] = [
       "남해지방해양경찰청 정책자문위원회 임시회의(2026.11.30)에서 해양경찰청장 감사장을 받았습니다. 2018년부터 남해지방해양경찰청 정책자문위원으로 해양경찰의 정책과 현장을 지원해 온 활동에 대한 감사의 뜻입니다.",
     images: [
       "/images/evidence/south-sea-kcg-appreciation-2026-award.jpg",
+      "/images/evidence/south-sea-kcg-appreciation-2026-certificate.jpg",
       "/images/evidence/south-sea-kcg-appreciation-2026-group.jpg",
     ],
   },

@@ -67,6 +67,7 @@ export const impactTimeline: ImpactEntry[] = [
       "Recibí un certificado de agradecimiento del Comisionado General de la Guardia Costera de Corea en la reunión extraordinaria del Comité Asesor de Políticas de la Guardia Costera Regional del Mar del Sur (30 de noviembre de 2026), en reconocimiento a mi labor como asesor de políticas desde 2018.",
     images: [
       "/images/evidence/south-sea-kcg-appreciation-2026-award.jpg",
+      "/images/evidence/south-sea-kcg-appreciation-2026-certificate.jpg",
       "/images/evidence/south-sea-kcg-appreciation-2026-group.jpg",
     ],
   },

@@ -202,7 +202,7 @@ export const newsItems: NewsItem[] = [
     id: "iala-vdes-satellite-workshop-tokyo-2026",
     category: "enav",
     title: "IALA, 도쿄에서 위성 VDES 워크숍 개최",
-    summary: "국제항로표지기구(IALA)는 일본해상보안청, 해양정책연구소, 사사카와평화재단과 협력하여 2026년 11월 10일부터 13일까지 도쿄에서 위성 VDES 워크숍을 개최한다. 이 워크숍은 미래 해양 무선통신 및 e-Navigation 인프라의 핵심 기술인 위성 기반 VHF 데이터 교환 시스템을 다룬다.",
+    summary: "국제항로표지기구(IALA)는 일본 해상보안청, 해양정책연구소, 사사카와평화재단과 협력하여 2026년 11월 10일부터 13일까지 도쿄에서 위성 VDES 워크숍을 개최한다. 이 워크숍은 미래 해양 무선통신 및 e-Navigation 인프라의 핵심 기술인 위성 기반 VHF 데이터 교환 시스템을 다룬다.",
     date: "2026.10.30",
     source: "IALA",
     sourceUrl: "https://events.iala-aism.org/",

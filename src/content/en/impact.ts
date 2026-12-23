@@ -76,6 +76,7 @@ export const impactTimeline: ImpactEntry[] = [
       "Received a certificate of appreciation from the Commissioner General of the Korea Coast Guard at the extraordinary meeting of the South Sea Regional Coast Guard Policy Advisory Committee (Nov 30, 2026), in recognition of my work as a policy advisor to the South Sea Regional Coast Guard since 2018.",
     images: [
       "/images/evidence/south-sea-kcg-appreciation-2026-award.jpg",
+      "/images/evidence/south-sea-kcg-appreciation-2026-certificate.jpg",
       "/images/evidence/south-sea-kcg-appreciation-2026-group.jpg",
     ],
   },
